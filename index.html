@@ -1,6 +1,12 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>世界認字大冒險</title>
 <style>body{margin:0;background:#e8f7ff;font-family:system-ui;text-align:center;color:#18354b}main{max-width:650px;margin:auto;padding:16px}button{border:0;border-radius:14px;padding:14px;margin:5px;background:#ffcf59;font-size:20px;cursor:pointer}button:disabled{opacity:.4}.card{background:white;border-radius:22px;padding:20px;margin:15px 0;box-shadow:0 4px 15px #0001}#choices{display:grid;grid-template-columns:repeat(3,1fr)}#choices button{font-size:27px}.map{font-size:38px;line-height:1.8}small{color:#526779}#flag{font-size:65px}#picture{font-size:90px}#status{min-height:28px}</style></head><body><main><h1>🌍 世界認字大冒險</h1><div class="card"><div class="map">🌏 ✈️ 🌍 ✈️ 🌎 🐧</div><div id="place"></div><small id="progress"></small></div><div class="card" id="intro"><div id="flag"></div><h2 id="country"></h2><p id="fact"></p><button onclick="speakIntro()">🔊 聽介紹</button><button onclick="start()">開始闖關 ▶</button></div><div class="card" id="game" hidden><h3 id="stage"></h3><div id="picture"></div><p id="hint"></p><button onclick="speakWord()">🔊 聽題目</button><div id="choices"></div><p id="status"></p><button id="next" onclick="advance()" hidden>下一題 ➜</button></div><button onclick="resetGame()">重新開始</button><p><small>第一版：示意世界路線；語音依裝置支援情況播放。進度儲存在本機。</small></p></main>
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#18354b">
 <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js");
+}
+</script><script>
 const continents=[["亞洲","Asia"],["歐洲","Europe"],["非洲","Africa"],["北美洲","North America"],["南美洲","South America"],["大洋洲","Oceania"],["南極洲","Antarctica"]];
 const places=[
 ["台灣","Taiwan","🇹🇼","台灣有高山、海洋和美味的水果。"],["日本","Japan","🇯🇵","日本有富士山和新幹線。"],["韓國","South Korea","🇰🇷","韓國有美麗的宮殿。"],["菲律賓","Philippines","🇵🇭","菲律賓有許多島嶼。"],["泰國","Thailand","🇹🇭","泰國有熱帶水果。"],["印度","India","🇮🇳","印度有泰姬瑪哈陵。"],
