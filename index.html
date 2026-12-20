@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#18354b"><link rel="manifest" href="./manifest.webmanifest">
-<title>世界認字大冒險 V7.3</title><style>
+<title>世界認字大冒險 V7.0</title><style>
 *{box-sizing:border-box}body{margin:0;background:#e8f7ff;font-family:system-ui,"Noto Sans TC",sans-serif;text-align:center;color:#18354b;min-height:100dvh}main{max-width:650px;margin:auto;padding:14px 16px 24px}header{display:flex;align-items:center;gap:6px;text-align:left}h1{font-size:clamp(20px,4.8vw,28px);margin:10px 0;flex:1}button{border:0;border-radius:14px;padding:14px;margin:4px;background:#ffcf59;font:inherit;font-size:19px;font-weight:700;cursor:pointer;color:#18354b;touch-action:manipulation}button:active:not(:disabled){transform:scale(.97)}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #087fc0;outline-offset:3px}.icon{background:#d1ebf8;font-size:20px;padding:9px;line-height:1.15;margin:0;user-select:none}.card{background:white;border-radius:22px;padding:20px;margin:12px 0;box-shadow:0 4px 15px #0001}#place{font-weight:800;font-size:19px;line-height:1.4}small{color:#526779}.bar{height:8px;background:#dcebf1;border-radius:9px;overflow:hidden;margin-top:10px}.bar>div{height:100%;background:#43bb97;border-radius:9px;transition:width .3s}.map{position:relative;background:#e3f6ff;border-radius:20px;overflow:hidden;margin:-6px -6px 10px}.map canvas{display:block;width:100%;height:auto}#flag{font-size:68px;line-height:1.15;margin:6px 0}h2{font-size:29px;margin:10px 0 3px}#countryEn{font-size:20px;color:#507188;font-weight:700}#fact{font-size:19px;line-height:1.65;margin:12px 0 15px}.primary{background:#087fc0;color:white}.secondary{background:#d5efff}.start{display:block;width:100%;margin:10px 0 0}#stage{font-size:17px;margin:0;color:#456}.stars{font-size:25px;letter-spacing:4px;color:#efa625;margin:12px 0}#picture{font-size:clamp(52px,15vw,92px);min-height:100px;display:flex;align-items:center;justify-content:center;line-height:1.15;margin:8px 0;white-space:normal;overflow-wrap:anywhere}#picture.word{font-size:clamp(38px,10vw,62px);font-weight:900}#hint{font-size:19px;font-weight:700;margin:12px 0 4px}#choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:13px 0}#choices button{font-size:clamp(20px,5.7vw,31px);min-height:78px;margin:0;padding:12px 4px;overflow-wrap:anywhere;line-height:1.25;border:2px solid #ffcd52;background:#fff3c9}#choices button.pic{font-size:clamp(35px,8vw,51px);background:#f4fbff;border-color:#b2dff4;line-height:1.35;min-height:96px}#choices.pairs{grid-template-columns:1fr}#choices button.pair{display:flex;align-items:center;justify-content:center;gap:20px;font-size:23px;min-height:63px}button .pairIcon{font-size:39px}#choices button.correct{background:#b3efb9;border-color:#47b66c;opacity:1}#choices button.wrong{background:#ffe4e4;border-color:#e59d9d;opacity:.65}#zhuyin{font-size:20px;color:#24608a;margin:0 0 10px;font-weight:700}#status{min-height:28px;font-size:18px;font-weight:700;margin:12px 0;color:#35607a}#next{width:100%;margin:0}.audioHint{font-size:15px;color:#6a5c48;margin:6px 0}.overlay{position:fixed;inset:0;background:#102e4bdf;z-index:10;display:grid;place-items:center;padding:15px;overflow:auto}.overlay>article{max-width:620px;width:100%;background:white;border-radius:24px;padding:22px;box-shadow:0 15px 70px #071c32aa}.overlay[hidden],[hidden]{display:none!important}.award{font-size:80px;animation:pop .65s ease}.spark{animation:pop .45s ease}@keyframes pop{0%{transform:scale(.4)}65%{transform:scale(1.13)}100%{transform:scale(1)}}.flightbox{padding:17px!important;background:#e9f8ff!important}#flightHeader{font-size:20px;margin:5px 0}#flightCanvas{display:block;width:100%;height:auto;margin:auto;background:#d7f2ff;border-radius:17px}#route{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:18px;padding:8px 0}#flightStatus{font-size:16px;color:#365a73;min-height:24px}.tiny{font-size:13px;color:#557084;margin:10px 0}.parentstats{white-space:pre-line;text-align:left;line-height:1.8;background:#edf7ff;padding:14px;border-radius:12px}#reviewList{width:100%;font:inherit;border:1px solid #bed8e6;border-radius:9px;padding:9px}.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:12}.confetti i{position:absolute;top:-25px;animation:fall 1.5s ease-out forwards;font-style:normal;font-size:26px}@keyframes fall{to{transform:translateY(105vh) rotate(460deg);opacity:.1}}@media(max-width:430px){.card{padding:16px}#choices button{min-height:68px}button{font-size:17px;padding:12px}#route{font-size:15px}#picture{min-height:85px}.overlay>article{padding:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 #picture.reading{min-height:0;font-size:clamp(20px,4.8vw,27px);line-height:1.7;padding:14px;background:#edf7ff;border-radius:14px;text-align:left;font-weight:600}#picture.phrase{font-size:clamp(23px,6vw,36px);line-height:1.4;font-weight:800}#choices.sentences{grid-template-columns:1fr}#choices.sentences button{font-size:clamp(19px,4.5vw,25px);min-height:58px;padding:13px 12px;text-align:left;line-height:1.4}#zhuyin{overflow-wrap:anywhere}/* V6: geography-rich flight and destination explorer. */
 .version{font-size:11px;font-weight:700;color:#577e91;white-space:nowrap}
@@ -143,16 +143,8 @@
 .atlas-rounds,.passport-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
 .atlas-summary{flex-wrap:wrap}
 .atlas-pin{min-width:25px}
-#hint{white-space:pre-line}#choices.sentences button{overflow-wrap:anywhere}.voice-availability{white-space:pre-line;line-height:1.5;color:#386075;font-size:13px;background:#edf7fb;border-radius:10px;padding:10px;margin:10px 0}
-.voice-roles{border:1px solid #d5e9f2;border-radius:10px;padding:10px;margin:10px 0}
-.voice-roles summary{cursor:pointer;font-size:14px;font-weight:700;color:#386075}
-.voice-roles small{margin-top:8px}
-.voice-role-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px}
-.voice-role-grid>div{min-width:0}
-.voice-test-grid{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
-.voice-test-grid button{font-size:14px;flex:1 1 102px;padding:10px;margin:2px}
-</style></head><body><main>
-<header><h1>🌍 世界認字大冒險 <small class="version">V7.3</small></h1><button class="icon" id="sound" aria-label="聲音開關">🔊</button><button class="icon" id="passportOpen" aria-label="打開旅行護照" title="旅行護照">📕</button><button class="icon" id="lock" aria-label="長按兩秒開啟家長模式" title="長按兩秒開啟家長模式">🔒</button></header>
+#hint{white-space:pre-line}#choices.sentences button{overflow-wrap:anywhere}</style></head><body><main>
+<header><h1>🌍 世界認字大冒險 <small class="version">V7.0</small></h1><button class="icon" id="sound" aria-label="聲音開關">🔊</button><button class="icon" id="passportOpen" aria-label="打開旅行護照" title="旅行護照">📕</button><button class="icon" id="lock" aria-label="長按兩秒開啟家長模式" title="長按兩秒開啟家長模式">🔒</button></header>
 <div class="card" id="top"><div id="place"></div><small id="progress"></small><div class="bar" role="progressbar" aria-label="全部六輪完成進度" aria-valuemin="0" aria-valuemax="6300" aria-valuenow="0"><div id="bar"></div></div><button id="atlasOpen">🗺️ 世界探索地圖</button></div>
 <div class="card" id="intro"><div class="map"><canvas id="introGlobe" width="600" height="230" aria-label="目前站點在地球上的位置"></canvas></div><div id="flag"></div><h2 id="country"></h2><div id="countryEn"></div><div class="continent-pill" id="introContinent"></div><p id="fact"></p><button class="secondary" id="introVoice">🔊 聽完整站點介紹</button><button class="primary start" id="start">開始闖關 ▶</button><div class="explore" id="introProfile"></div><button class="primary start" id="startAfterExplore">開始闖關 ▶</button></div>
 <div class="card" id="game" hidden><h3 id="stage"></h3><div id="stars" class="stars"></div><p id="hint"></p><div id="picture"></div><button class="secondary" id="hear">🔊 聽題目</button><div id="audioHint" class="audioHint" hidden></div><div id="choices"></div><p id="status" aria-live="polite"></p><p id="zhuyin" hidden></p><button class="primary" id="next" hidden>下一題 ➜</button></div>
@@ -170,7 +162,7 @@
 <div id="passport" class="overlay" hidden><article class="passport-box" role="dialog" aria-modal="true" aria-labelledby="passportTitle"><div class="passport-head"><h2 id="passportTitle">📕 Lilio 的旅行護照</h2><button class="icon" id="passportClose" aria-label="關閉護照">✕</button></div><p id="passportCount"></p><p class="passport-disclaimer">虛擬旅行收藏・非官方旅行文件</p><div id="passportContent"></div></article></div>
 <div id="atlas" class="overlay" hidden><article class="atlas-panel" role="dialog" aria-modal="true" aria-labelledby="atlasTitle"><div class="atlas-head"><h2 id="atlasTitle">🗺️ 世界探索地圖</h2><button class="icon" id="atlasClose" aria-label="關閉探索地圖">✕</button></div><div id="atlasContent"></div></article></div>
 <div id="wrongPractice" class="overlay" hidden><article class="error-review" role="dialog" aria-modal="true" aria-labelledby="wrongTitle"><h2 id="wrongTitle">📝 錯題複習</h2><p id="wrongStatus"></p><p class="error-prompt" id="wrongPrompt"></p><button class="secondary" id="wrongHear">🔊 聽題目</button><div class="error-options" id="wrongOpts"></div><p id="wrongFeedback" aria-live="polite"></p><p id="wrongHint"></p><button class="primary" id="wrongNext" hidden>下一題 ➜</button><button class="secondary" id="closeWrongPractice">返回家長模式</button></article></div>
-<div id="parent" class="overlay" hidden><article><h2>🔒 家長模式</h2><p class="parentstats" id="stats"></p><label for="reviewList">複習已完成站點</label><p><select id="reviewList"></select></p><button class="secondary" id="review">開始複習</button><button class="secondary" id="backTrip" hidden>返回主線</button><button class="secondary" id="wrongPracticeBtn">📝 複習答錯的字詞</button><section class="parent-settings"><h3>🔊 語音設定</h3><label for="voiceStyle">朗讀音色</label><select id="voiceStyle"><option value="random">🎲 男女聲隨機</option><option value="male">固定男聲</option><option value="female">固定女聲</option><option value="fixed">原本／自訂音色</option></select><div id="voiceFixed"><label for="voiceZh">中文聲音</label><select id="voiceZh"></select><label for="voiceEn">英文聲音</label><select id="voiceEn"></select></div><p id="voiceAvailability" class="voice-availability" aria-live="polite"></p><details id="voiceRoles" class="voice-roles"><summary>自訂男聲、女聲</summary><small>若裝置沒有標記男、女音色，請自行選聲音並試聽。中文與英文可分開指定。</small><div class="voice-role-grid"><div><label for="voiceMaleZh">中文男聲</label><select id="voiceMaleZh"></select></div><div><label for="voiceFemaleZh">中文女聲</label><select id="voiceFemaleZh"></select></div><div><label for="voiceMaleEn">英文男聲</label><select id="voiceMaleEn"></select></div><div><label for="voiceFemaleEn">英文女聲</label><select id="voiceFemaleEn"></select></div></div></details><label for="speechRate">朗讀速度 <span id="speechRateLabel"></span></label><input type="range" id="speechRate" min="0.65" max="1.1" step="0.01"><small>一次完整朗讀會選用同一性別的音色；沒有相符的聲音時沿用原聲，不強制變聲。</small><div class="voice-test-grid"><button class="secondary" id="voiceTest">試聽目前模式</button><button class="secondary" id="voiceMaleTest">試聽男聲</button><button class="secondary" id="voiceFemaleTest">試聽女聲</button></div></section><button class="secondary" id="reset">清除新版進度</button><button class="primary" id="closeParent">返回遊戲</button></article></div>
+<div id="parent" class="overlay" hidden><article><h2>🔒 家長模式</h2><p class="parentstats" id="stats"></p><label for="reviewList">複習已完成站點</label><p><select id="reviewList"></select></p><button class="secondary" id="review">開始複習</button><button class="secondary" id="backTrip" hidden>返回主線</button><button class="secondary" id="wrongPracticeBtn">📝 複習答錯的字詞</button><section class="parent-settings"><h3>🔊 語音設定</h3><label for="voiceZh">中文聲音</label><select id="voiceZh"></select><label for="voiceEn">英文聲音</label><select id="voiceEn"></select><label for="speechRate">朗讀速度 <span id="speechRateLabel"></span></label><input type="range" id="speechRate" min="0.65" max="1.1" step="0.01"><small>可選聲音依裝置語音服務而異。</small><button class="secondary" id="voiceTest">試聽</button></section><button class="secondary" id="reset">清除新版進度</button><button class="primary" id="closeParent">返回遊戲</button></article></div>
 <div class="confetti" id="confetti"></div>
 <script>
 'use strict';
@@ -303,78 +295,21 @@ function atlasChoose(n){if(atlasState(n)==='locked'){const note=$('atlasNote');n
  const map=makeEl('canvas');map.width=600;map.height=230;map.setAttribute('aria-label',p.name+'的位置');const profile=makeEl('div','explore'),voice=makeEl('button','primary','🔊 重聽介紹');voice.onclick=()=>speakProfile(n);detail.append(map,makeEl('div','detail-flag',p.flag),makeEl('h3','',p.name),makeEl('div','continent-pill',p.continent+' · '+p.continentEn),makeEl('p','',p.fact),profile,voice);c.replaceChildren(back,detail);renderProfile(profile,n);globe(map,p,1,p);$('atlas').querySelector('article').scrollTop=0
 }
 
-// Browser speech voices do not expose gender as a standard property. Use conservative
-// name-based hints and allow the parent to explicitly assign any available voice.
-function voicesOf(lang){try{return speechSynthesis.getVoices().filter(v=>{const l=String(v.lang||'').toLowerCase();return lang.startsWith('zh')?(l.startsWith('zh')||l.startsWith('cmn')):l.startsWith('en')})}catch{return []}}
-function voiceGender(v,lang){
- const label=(String(v.name||'')+' '+String(v.voiceURI||'')).toLowerCase();
- if(/\bfemale\b|女聲|女性/.test(label))return 'female';
- if(/\bmale\b|男聲|男性/.test(label))return 'male';
- if(lang.startsWith('zh')){
-  if(/yunjhe|yunxi|yunyang|yunjian|yunhao|yunfeng|yunze|yunxia|zhiwei|kangkang/.test(label))return 'male';
-  if(/hsiaochen|hsiaoyu|hanhan|xiaoxiao|xiaoyi|xiaohan|xiaomo|xiaorui|xiaoshuang|xiaoxuan|xiaoyan|xiaoyou|xiaozhen|ting[- ]?ting|meijia|huihui|yaoyao/.test(label))return 'female';
- }else{
-  if(/\b(david|mark|guy|ryan|tony|davis|jason|brandon|christopher|eric|andrew|brian|roger|steffan|thomas|daniel|fred|alex|george|oliver|aaron|arthur|lee|james|rishi)(?:neural)?\b/.test(label))return 'male';
-  if(/\b(zira|aria|jenny|ana|amber|emma|michelle|sonia|libby|samantha|karen|moira|tessa|serena|susan|hazel|victoria|allison|ava)(?:neural)?\b/.test(label))return 'female';
- }
- return '';
-}
-function voiceKey(lang){return lang.startsWith('zh')?'voiceZH':'voiceEN'}
-function roleKey(lang,gender){return (lang.startsWith('zh')?'voiceZh':'voiceEn')+(gender==='male'?'Male':'Female')}
-function genderVoice(lang,gender){
- if(!gender)return undefined;
- const voices=voicesOf(lang),manual=state[roleKey(lang,gender)];
- if(manual){const matched=voices.find(v=>v.voiceURI===manual);if(matched)return matched}
- const locale=v=>String(v.lang||'').toLowerCase().replace(/_/g,'-');
- const target=lang.toLowerCase();
- // Preserve Taiwan pronunciation for the automatic Chinese mode. Other Mandarin
- // regions remain available for explicit selection, but are never silently substituted.
- const candidates=voices.filter(v=>voiceGender(v,lang)===gender && (!lang.startsWith('zh')||locale(v)===target||locale(v)==='cmn-tw'||locale(v)==='zh-hant-tw'));
- return candidates.find(v=>locale(v)===target&&v.localService)||candidates.find(v=>locale(v)===target)||candidates.find(v=>v.localService)||candidates[0];
-}
-function configuredVoice(lang,gender){
- const selected=genderVoice(lang,gender);if(selected)return selected;
- const name=state[voiceKey(lang)];return voicesOf(lang).find(v=>v.voiceURI===name)
-}
-let lastVoiceRole='',sameVoiceRole=0;
-function chooseVoiceRole(force){
- if(force==='male'||force==='female')return force;
- if(state.voiceStyle==='fixed')return '';
- if(state.voiceStyle==='male'||state.voiceStyle==='female')return state.voiceStyle;
- let role=Math.random()<.5?'male':'female';
- // Independent randomized narrations, with a cap on long streaks of the same role.
- if(role===lastVoiceRole&&sameVoiceRole>=2)role=role==='male'?'female':'male';
- sameVoiceRole=role===lastVoiceRole?sameVoiceRole+1:1;lastVoiceRole=role;
- return role;
-}
-function fillVoiceSelect(id,lang,key,defaultLabel='系統預設聲音'){
- const select=$(id);select.replaceChildren();const sys=makeEl('option','',defaultLabel);sys.value='';select.append(sys);
- for(const v of voicesOf(lang)){const g=voiceGender(v,lang);const o=makeEl('option','',v.name+' ('+v.lang+')'+(g?'・'+(g==='male'?'男聲候選':'女聲候選'):''));o.value=v.voiceURI;select.append(o)}
- select.value=state[key]||'';
+function voicesOf(lang){try{return speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lang.slice(0,2).toLowerCase()))}catch{return []}}
+function configuredVoice(lang){const key=lang.startsWith('zh')?'voiceZH':'voiceEN',name=state[key];return voicesOf(lang).find(v=>v.voiceURI===name)}
+function fillVoiceSelect(id,lang,key){
+ const select=$(id);select.replaceChildren();const sys=makeEl('option','','系統預設聲音');sys.value='';select.append(sys);
+ for(const v of voicesOf(lang)){const o=makeEl('option','',v.name+' ('+v.lang+')');o.value=v.voiceURI;select.append(o)}select.value=state[key]||'';
  if(state[key]&&!Array.from(select.children).some(x=>x.value===state[key]))select.value='';
 }
-function voiceAvailability(){
- const mode=state.voiceStyle;$('voiceFixed').hidden=mode!=='fixed';$('voiceRoles').hidden=mode==='fixed';
- const desc=(lang,gender)=>{const v=genderVoice(lang,gender);return v?v.name+' ('+v.lang+')':'未辨識，使用原聲'};
- $('voiceAvailability').textContent=mode==='fixed'?'使用原本指定的中文、英文音色。':('中文男聲：'+desc('zh-TW','male')+'\n中文女聲：'+desc('zh-TW','female')+'\n英文男聲：'+desc('en-US','male')+'\n英文女聲：'+desc('en-US','female'));
-}
-function populateVoiceSettings(){
- $('voiceStyle').value=state.voiceStyle;fillVoiceSelect('voiceZh','zh-TW','voiceZH');fillVoiceSelect('voiceEn','en-US','voiceEN');
- fillVoiceSelect('voiceMaleZh','zh-TW','voiceZhMale','自動辨識男聲');fillVoiceSelect('voiceFemaleZh','zh-TW','voiceZhFemale','自動辨識女聲');
- fillVoiceSelect('voiceMaleEn','en-US','voiceEnMale','自動辨識男聲');fillVoiceSelect('voiceFemaleEn','en-US','voiceEnFemale','自動辨識女聲');
- voiceAvailability();$('speechRate').value=String(state.speechRate);$('speechRateLabel').textContent=Number(state.speechRate).toFixed(2)+'×';$('wrongPracticeBtn').disabled=!Object.keys(state.errors).length
-}
+function populateVoiceSettings(){fillVoiceSelect('voiceZh','zh-TW','voiceZH');fillVoiceSelect('voiceEn','en-US','voiceEN');$('speechRate').value=String(state.speechRate);$('speechRateLabel').textContent=Number(state.speechRate).toFixed(2)+'×';$('wrongPracticeBtn').disabled=!Object.keys(state.errors).length}
 function wireStudy(){
- $('voiceStyle').onchange=()=>{state.voiceStyle=$('voiceStyle').value;save();voiceAvailability()};
- for(const [id,key] of [['voiceZh','voiceZH'],['voiceEn','voiceEN'],['voiceMaleZh','voiceZhMale'],['voiceFemaleZh','voiceZhFemale'],['voiceMaleEn','voiceEnMale'],['voiceFemaleEn','voiceEnFemale']])$(id).onchange=()=>{state[key]=$(id).value;save();voiceAvailability()};
+ $('voiceZh').onchange=()=>{state.voiceZH=$('voiceZh').value;save()};$('voiceEn').onchange=()=>{state.voiceEN=$('voiceEn').value;save()};
  $('speechRate').oninput=()=>{state.speechRate=Number($('speechRate').value);$('speechRateLabel').textContent=state.speechRate.toFixed(2)+'×';save()};
- const preview=role=>talk([['你好，歡迎來到世界認字大冒險！','zh-TW'],['Hello! Let’s explore the world!','en-US']],null,role);
- $('voiceTest').onclick=()=>preview();$('voiceMaleTest').onclick=()=>preview('male');$('voiceFemaleTest').onclick=()=>preview('female');
+ $('voiceTest').onclick=()=>talk([['你好，歡迎來到世界認字大冒險！','zh-TW'],['Hello! Let’s explore the world!','en-US']]);
  $('wrongPracticeBtn').onclick=openWrongPractice;$('closeWrongPractice').onclick=closeWrongPractice;$('wrongNext').onclick=()=>{wrongCursor++;drawWrongPractice()};
  if('speechSynthesis'in window&&typeof speechSynthesis.addEventListener==='function')speechSynthesis.addEventListener('voiceschanged',()=>{if(!$('parent').hidden)populateVoiceSettings()});
- try{if('speechSynthesis'in window)speechSynthesis.getVoices()}catch{}
 }
-
 let wrongSet=[],wrongCursor=0,wrongCorrect=false;
 function openWrongPractice(){
  stopSpeech();wrongSet=[];
@@ -494,15 +429,15 @@ function showPassportDetail(n){
 }
 
 const $=id=>document.getElementById(id), KEY='worldWordAdventureV5', OLD_KEY='worldWordAdventureV4', TOTAL=DATA.length*25, LAST=DATA.length-1, roundOf=p=>Math.floor(p/42), roundName=p=>ROUND_LABELS[roundOf(p)];
-const defaults=()=>({contentVersion:7,place:0,index:0,finished:false,first:0,attempts:0,errors:{},muted:false,geoStars:{},stampDates:{},wrongPracticed:{},voiceZH:'',voiceEN:'',speechRate:.82,voiceStyle:'random',voiceZhMale:'',voiceZhFemale:'',voiceEnMale:'',voiceEnFemale:''});
-let state=defaults();try{const valid=(s,max)=>s&&Number.isInteger(s.place)&&s.place>=0&&s.place<max&&Number.isInteger(s.index)&&s.index>=0&&s.index<=25;const s=JSON.parse(localStorage.getItem(KEY)||'null');if(valid(s,DATA.length)){state={...state,...s};if(!s.voiceStyle&&(s.voiceZH||s.voiceEN))state.voiceStyle='fixed';if((s.contentVersion||0)<7&&s.finished){state.place=126;state.index=0;state.finished=false}state.contentVersion=7}else{const old=JSON.parse(localStorage.getItem(OLD_KEY)||'null');if(valid(old,42)){state={...state,...old};if(!old.voiceStyle&&(old.voiceZH||old.voiceEN))state.voiceStyle='fixed';if(old.finished){state.place=42;state.index=0;state.finished=false}localStorage.setItem(KEY,JSON.stringify(state))}}}catch{}
-state.stampDates=cleanStampDates(state.stampDates);state.geoStars=state.geoStars&&typeof state.geoStars==='object'?state.geoStars:{};state.wrongPracticed=state.wrongPracticed&&typeof state.wrongPracticed==='object'?state.wrongPracticed:{};state.speechRate=Math.max(.65,Math.min(1.1,Number(state.speechRate)||.82));if(!['random','male','female','fixed'].includes(state.voiceStyle))state.voiceStyle='random';
+const defaults=()=>({contentVersion:7,place:0,index:0,finished:false,first:0,attempts:0,errors:{},muted:false,geoStars:{},stampDates:{},wrongPracticed:{},voiceZH:'',voiceEN:'',speechRate:.82});
+let state=defaults();try{const valid=(s,max)=>s&&Number.isInteger(s.place)&&s.place>=0&&s.place<max&&Number.isInteger(s.index)&&s.index>=0&&s.index<=25;const s=JSON.parse(localStorage.getItem(KEY)||'null');if(valid(s,DATA.length)){state={...state,...s};if((s.contentVersion||0)<7&&s.finished){state.place=126;state.index=0;state.finished=false}state.contentVersion=7}else{const old=JSON.parse(localStorage.getItem(OLD_KEY)||'null');if(valid(old,42)){state={...state,...old};if(old.finished){state.place=42;state.index=0;state.finished=false}localStorage.setItem(KEY,JSON.stringify(state))}}}catch{}
+state.stampDates=cleanStampDates(state.stampDates);state.geoStars=state.geoStars&&typeof state.geoStars==='object'?state.geoStars:{};state.wrongPracticed=state.wrongPracticed&&typeof state.wrongPracticed==='object'?state.wrongPracticed:{};state.speechRate=Math.max(.65,Math.min(1.1,Number(state.speechRate)||.82));
 let place=state.place,index=state.index,reviewing=false,answered=false,missed=false,hold=null,current=null,anim=null,flightEnd=null,activeScreen='intro',speechToken=0,autoTimer=null,audioContext;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
 function sync(){if(!reviewing){state.place=place;state.index=index;save()}}
 function soundIcon(){$('sound').textContent=state.muted?'🔇':'🔊'}
 function stopSpeech(){speechToken++;clearTimeout(autoTimer);if('speechSynthesis'in window)window.speechSynthesis.cancel()}
-function talk(parts,onError,forceRole){stopSpeech();if(state.muted||!('speechSynthesis'in window)){if(onError)onError();return}const token=speechToken,role=chooseVoiceRole(forceRole);try{for(const [s,lang] of parts){const u=new SpeechSynthesisUtterance(s);u.lang=lang;u.rate=state.speechRate;const voice=configuredVoice(lang,role);if(voice)u.voice=voice;u.onerror=e=>{if(token===speechToken&&e.error!=='interrupted'&&e.error!=='canceled'&&onError)onError()};speechSynthesis.speak(u)}}catch{if(onError)onError()}}
+function talk(parts,onError){stopSpeech();if(state.muted||!('speechSynthesis'in window)){if(onError)onError();return}const token=speechToken;try{for(const [s,lang] of parts){const u=new SpeechSynthesisUtterance(s);u.lang=lang;u.rate=state.speechRate;const voice=configuredVoice(lang);if(voice)u.voice=voice;u.onerror=e=>{if(token===speechToken&&e.error!=='interrupted'&&e.error!=='canceled'&&onError)onError()};speechSynthesis.speak(u)}}catch{if(onError)onError()}}
 function tone(freq,d=.16,delay=0){if(state.muted)return;try{audioContext=audioContext||new (window.AudioContext||window.webkitAudioContext)();audioContext.resume().catch(()=>{});const o=audioContext.createOscillator(),g=audioContext.createGain(),t=audioContext.currentTime+delay;o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.07,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(audioContext.destination);o.start(t);o.stop(t+d)}catch{}}
 function chime(){tone(523);tone(659,.18,.12);tone(784,.22,.25)}
 // Bilingual feedback: each phrase plays once per shuffled cycle; no adjacent repeats.
