@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#18354b"><link rel="manifest" href="./manifest.webmanifest">
-<title>世界認字大冒險 V6.3</title><style>
+<title>世界認字大冒險 V6.4</title><style>
 *{box-sizing:border-box}body{margin:0;background:#e8f7ff;font-family:system-ui,"Noto Sans TC",sans-serif;text-align:center;color:#18354b;min-height:100dvh}main{max-width:650px;margin:auto;padding:14px 16px 24px}header{display:flex;align-items:center;gap:6px;text-align:left}h1{font-size:clamp(20px,4.8vw,28px);margin:10px 0;flex:1}button{border:0;border-radius:14px;padding:14px;margin:4px;background:#ffcf59;font:inherit;font-size:19px;font-weight:700;cursor:pointer;color:#18354b;touch-action:manipulation}button:active:not(:disabled){transform:scale(.97)}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #087fc0;outline-offset:3px}.icon{background:#d1ebf8;font-size:20px;padding:9px;line-height:1.15;margin:0;user-select:none}.card{background:white;border-radius:22px;padding:20px;margin:12px 0;box-shadow:0 4px 15px #0001}#place{font-weight:800;font-size:19px;line-height:1.4}small{color:#526779}.bar{height:8px;background:#dcebf1;border-radius:9px;overflow:hidden;margin-top:10px}.bar>div{height:100%;background:#43bb97;border-radius:9px;transition:width .3s}.map{position:relative;background:#e3f6ff;border-radius:20px;overflow:hidden;margin:-6px -6px 10px}.map canvas{display:block;width:100%;height:auto}#flag{font-size:68px;line-height:1.15;margin:6px 0}h2{font-size:29px;margin:10px 0 3px}#countryEn{font-size:20px;color:#507188;font-weight:700}#fact{font-size:19px;line-height:1.65;margin:12px 0 15px}.primary{background:#087fc0;color:white}.secondary{background:#d5efff}.start{display:block;width:100%;margin:10px 0 0}#stage{font-size:17px;margin:0;color:#456}.stars{font-size:25px;letter-spacing:4px;color:#efa625;margin:12px 0}#picture{font-size:clamp(52px,15vw,92px);min-height:100px;display:flex;align-items:center;justify-content:center;line-height:1.15;margin:8px 0;white-space:normal;overflow-wrap:anywhere}#picture.word{font-size:clamp(38px,10vw,62px);font-weight:900}#hint{font-size:19px;font-weight:700;margin:12px 0 4px}#choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:13px 0}#choices button{font-size:clamp(20px,5.7vw,31px);min-height:78px;margin:0;padding:12px 4px;overflow-wrap:anywhere;line-height:1.25;border:2px solid #ffcd52;background:#fff3c9}#choices button.pic{font-size:clamp(35px,8vw,51px);background:#f4fbff;border-color:#b2dff4;line-height:1.35;min-height:96px}#choices.pairs{grid-template-columns:1fr}#choices button.pair{display:flex;align-items:center;justify-content:center;gap:20px;font-size:23px;min-height:63px}button .pairIcon{font-size:39px}#choices button.correct{background:#b3efb9;border-color:#47b66c;opacity:1}#choices button.wrong{background:#ffe4e4;border-color:#e59d9d;opacity:.65}#zhuyin{font-size:20px;color:#24608a;margin:0 0 10px;font-weight:700}#status{min-height:28px;font-size:18px;font-weight:700;margin:12px 0;color:#35607a}#next{width:100%;margin:0}.audioHint{font-size:15px;color:#6a5c48;margin:6px 0}.overlay{position:fixed;inset:0;background:#102e4bdf;z-index:10;display:grid;place-items:center;padding:15px;overflow:auto}.overlay>article{max-width:620px;width:100%;background:white;border-radius:24px;padding:22px;box-shadow:0 15px 70px #071c32aa}.overlay[hidden],[hidden]{display:none!important}.award{font-size:80px;animation:pop .65s ease}.spark{animation:pop .45s ease}@keyframes pop{0%{transform:scale(.4)}65%{transform:scale(1.13)}100%{transform:scale(1)}}.flightbox{padding:17px!important;background:#e9f8ff!important}#flightHeader{font-size:20px;margin:5px 0}#flightCanvas{display:block;width:100%;height:auto;margin:auto;background:#d7f2ff;border-radius:17px}#route{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:18px;padding:8px 0}#flightStatus{font-size:16px;color:#365a73;min-height:24px}.tiny{font-size:13px;color:#557084;margin:10px 0}.parentstats{white-space:pre-line;text-align:left;line-height:1.8;background:#edf7ff;padding:14px;border-radius:12px}#reviewList{width:100%;font:inherit;border:1px solid #bed8e6;border-radius:9px;padding:9px}.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:12}.confetti i{position:absolute;top:-25px;animation:fall 1.5s ease-out forwards;font-style:normal;font-size:26px}@keyframes fall{to{transform:translateY(105vh) rotate(460deg);opacity:.1}}@media(max-width:430px){.card{padding:16px}#choices button{min-height:68px}button{font-size:17px;padding:12px}#route{font-size:15px}#picture{min-height:85px}.overlay>article{padding:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 #picture.reading{min-height:0;font-size:clamp(20px,4.8vw,27px);line-height:1.7;padding:14px;background:#edf7ff;border-radius:14px;text-align:left;font-weight:600}#picture.phrase{font-size:clamp(23px,6vw,36px);line-height:1.4;font-weight:800}#choices.sentences{grid-template-columns:1fr}#choices.sentences button{font-size:clamp(19px,4.5vw,25px);min-height:58px;padding:13px 12px;text-align:left;line-height:1.4}#zhuyin{overflow-wrap:anywhere}/* V6: geography-rich flight and destination explorer. */
 .version{font-size:11px;font-weight:700;color:#577e91;white-space:nowrap}
@@ -85,15 +85,6 @@
 .atlas-card.visited{background:#e0f5e9;border-color:#abd6c2}.atlas-card.current{background:#fff2c9;border-color:#f3d67d}.atlas-card small{font-size:11px;line-height:1.25}.atlas-card .atlas-card-label{overflow-wrap:anywhere}.atlas-note{margin:10px 0;padding:9px 11px;background:#edf5fb;border-radius:10px;font-size:14px}
 .medal-row{display:flex;align-items:center;gap:7px;margin:9px 0;font-size:13px;color:#537384;font-weight:700}.medal-earned{color:#8a6012;background:#fff0bd;padding:5px 8px;border-radius:999px}
 .stamp .stamp-art{font-size:16px}.stamp .stamp-extra{font-size:10px;color:#945b08}.stamp:disabled .stamp-extra{color:#78909d}
-#flightCinema{position:relative;overflow:hidden;height:73px;margin:7px 0;border-radius:12px;background:linear-gradient(#67b9e8,#d4f5fc 74%,#7eb578 75%,#94bc7d 100%);isolation:isolate}
-#flightCinema .runway{position:absolute;inset:auto -5% 0;height:19px;background:#526979;border-top:2px solid #dfeaf2;transform:skewX(-14deg);box-shadow:0 -1px 5px #18354b66}
-#flightCinema .runway:after{content:"";position:absolute;left:0;right:0;top:7px;border-top:3px dashed #f7f3d3}
-#flightCinema .cloud{position:absolute;font-size:35px;top:-5px;opacity:.8;animation:moveCloud 7s linear infinite}#flightCinema .cloud.c2{left:45%;top:10px;animation-duration:10s}#flightCinema .cloud.c3{left:78%;top:-10px;animation-duration:8s}
-#flightCinema .jet{position:absolute;left:12%;top:14px;font-size:40px;line-height:1;filter:drop-shadow(0px 5px 3px #1c55764d)}
-#flightCinema[data-phase="takeoff"] .jet{animation:takeOff 2.2s ease-out both}
-#flightCinema[data-phase="cruise"]{background:linear-gradient(#4199da,#c9edff)}#flightCinema[data-phase="cruise"] .runway{display:none}#flightCinema[data-phase="cruise"] .jet{left:45%;top:14px;animation:cruiseJet 2s ease-in-out infinite alternate}
-#flightCinema[data-phase="landing"] .jet{animation:touchDown 2.1s ease-in-out both}#flightCinema[data-phase="arrived"] .jet{left:74%;top:25px}
-@keyframes moveCloud{from{transform:translateX(70px)}to{transform:translateX(-120px)}}@keyframes takeOff{from{left:8%;top:25px;transform:rotate(12deg)}to{left:67%;top:0;transform:rotate(-13deg)}}@keyframes cruiseJet{to{transform:translateY(-5px)}}@keyframes touchDown{from{left:17%;top:0;transform:rotate(7deg)}to{left:73%;top:25px;transform:rotate(0deg)}}
 .parent-settings{border-top:1px solid #dce9ed;margin-top:14px;padding-top:12px;text-align:left}.parent-settings h3{margin:0 0 7px;color:#3c5a72;font-size:18px}.parent-settings label{display:block;font-size:14px;font-weight:700;margin:9px 0 5px}.parent-settings select{padding:9px;width:100%;border:1px solid #c5d9e5;border-radius:9px;font-size:14px}
 .parent-settings input[type=range]{width:100%;accent-color:#087fc0}.parent-settings small{font-size:12px;display:block}
 .error-review{max-height:calc(100dvh - 30px);overflow:auto}.error-review h2{margin:0 0 8px}.error-review .error-prompt{font-size:21px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0;font-weight:700}.error-options{display:grid;gap:8px}.error-options button{margin:0;white-space:normal;overflow-wrap:anywhere;font-size:17px}.error-options button.good{background:#a8edc1}.error-options button.bad{background:#ffd8cf}
@@ -101,23 +92,70 @@
 @media(max-width:380px){.atlas-panel{padding:12px!important}.atlas-pin.continent{font-size:10px;padding:4px 5px}.atlas-pin{font-size:11px}}
 @media(prefers-reduced-motion:reduce){#flightCinema *{animation:none!important}}
 
+/* Original fictional travel-stamp collection and local flight scenery. */
+.passport-disclaimer{margin:5px 0 12px;font-size:12px;line-height:1.45;color:#587282}
+#passportCount{font-size:14px;line-height:1.55;margin:7px 0 4px}
+.passport-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stamp{display:flex;justify-content:flex-start;gap:4px;padding:5px;min-height:0;background:#fffdf8;border:1px solid #d9e5e7;box-shadow:0 2px 5px #21394a0c;overflow:hidden}
+.stamp:disabled{background:#f0f3f4;border-color:#dbe3e7;box-shadow:none}
+.travel-stamp{--stamp-ink:#286b51;--stamp-paper:#e8f7ed;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:100%;min-width:0;max-width:210px;min-height:142px;padding:10px 8px;color:var(--stamp-ink);background:var(--stamp-paper);border:2px solid var(--stamp-ink);border-radius:15px;font-weight:800;text-align:center;overflow-wrap:anywhere;isolation:isolate}
+.travel-stamp:before{content:"";position:absolute;inset:4px;border:1px dashed var(--stamp-ink);border-radius:inherit;opacity:.5;pointer-events:none}
+.shape-0{border-radius:24px 24px 10px 10px}.shape-1{border-radius:50px 50px 14px 14px}.shape-2{border-radius:11px;border-style:double;border-width:4px}.shape-3{border-radius:8px 25px 8px 25px}.shape-4{border-radius:20px 8px 20px 8px}.shape-5{border-radius:28px 28px 28px 28px}
+.stamp-series{font-size:10px;letter-spacing:.025em;line-height:1.2}
+.stamp-picture{font-size:31px;line-height:1.18;margin:2px 0}
+.stamp-country{font-size:13px;line-height:1.2}
+.stamp-en{font-size:9px;font-weight:700;line-height:1.15}
+.stamp-serial{font-size:8px;letter-spacing:.025em;border-top:1px dotted currentColor;padding-top:4px;line-height:1.1}
+.stamp-locked{--stamp-ink:#647a85!important;--stamp-paper:#e9eef0!important}
+.stamp .stamp-date,.stamp .stamp-extra{color:#496a7a;margin:0;font-size:10px;line-height:1.3}
+.stamp .stamp-extra:empty{display:none}
+.passport-detail .travel-stamp{margin:12px auto 6px;min-height:185px;max-width:235px;padding:14px 18px}
+.passport-detail .stamp-country{font-size:21px}.passport-detail .stamp-picture{font-size:44px}.passport-detail .stamp-en{font-size:13px}.passport-detail .stamp-series{font-size:12px}.passport-detail .stamp-serial{font-size:10px}
+.achievement-stamp{display:flex;align-items:center;gap:9px;background:var(--stamp-paper,#fff4d5);border:1px solid var(--stamp-ink,#ba8a32);color:var(--stamp-ink,#785617);border-radius:13px;padding:9px 11px;text-align:left;margin:9px 0}
+.achievement-symbol{display:grid;place-items:center;flex:0 0 43px;height:43px;border:2px solid currentColor;border-radius:50%;font-size:24px;line-height:1}
+.achievement-copy{display:flex;flex-direction:column;gap:3px;min-width:0;font-size:14px;overflow-wrap:anywhere}
+.achievement-copy small{font-size:11px;color:inherit;line-height:1.35}
+.round-achievement.earned{background:#fff2c4;border-color:#b88b35;color:#785617}
+.locked-achievement{background:#edf2f4!important;border-color:#d4dfe4!important;color:#647884!important}
+#awardStamp{display:grid;justify-items:center;gap:3px;margin-bottom:8px}
+#awardStamp .travel-stamp{min-height:145px;width:min(100%,210px);padding:10px}
+#awardStamp .stamp-picture{font-size:39px}#awardStamp .stamp-country{font-size:18px}
+#awardStamp .achievement-stamp{margin:4px 0;width:100%}
+#awardStamp .stamp-date{font-size:12px}
+#celebrate>article{max-height:calc(100dvh - 30px);overflow:auto}
+.stamp-impression{animation:stampImprint .62s cubic-bezier(.17,.65,.27,1.1) both}
+@keyframes stampImprint{0%{opacity:0;transform:translateY(-18px) scale(1.45) rotate(-13deg)}64%{opacity:1;transform:translateY(2px) scale(.93) rotate(3deg)}100%{opacity:1;transform:translateY(0) scale(1) rotate(-3deg)}}
+#flightCinema{height:auto;aspect-ratio:800/235;margin:8px 0;background:#a9dbee;border:1px solid #6ba4c9;position:relative}
+#flightScene{display:block;width:100%;height:100%;object-fit:cover}
+#arrivalStamp{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px;padding:8px;background:#12365066;z-index:2}
+#arrivalStamp .travel-stamp{width:124px;min-height:0;padding:5px 8px;gap:2px;box-shadow:0 3px 14px #193d5855}
+#arrivalStamp .stamp-picture{font-size:23px;margin:0}
+#arrivalStamp .stamp-series,#arrivalStamp .stamp-en{display:none}
+#arrivalStamp .stamp-country{font-size:11px}
+#arrivalStamp .stamp-serial{font-size:7.5px;padding:2px 0 0}
+.arrival-copy{color:white;text-shadow:0 2px 5px #112d44;font-size:14px;max-width:94px;font-weight:800;line-height:1.35;text-align:left}
+.flightbox{max-height:calc(100dvh - 20px);overflow:auto}
+.flight-actions{position:sticky;bottom:-1px;z-index:3;background:#122e4b;padding-top:3px}
+@media(max-width:410px){.passport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.travel-stamp{min-height:136px}}
+@media(max-height:730px){#flightCinema{height:clamp(72px,15dvh,110px);aspect-ratio:auto}#flightScene{object-fit:cover}#arrivalStamp{gap:8px;padding:4px}#arrivalStamp .travel-stamp{width:110px;padding:3px 6px}.arrival-copy{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.stamp-impression{animation:none!important;transform:none}}
 </style></head><body><main>
-<header><h1>🌍 世界認字大冒險 <small class="version">V6.3</small></h1><button class="icon" id="sound" aria-label="聲音開關">🔊</button><button class="icon" id="passportOpen" aria-label="打開旅行護照" title="旅行護照">📕</button><button class="icon" id="lock" aria-label="長按兩秒開啟家長模式" title="長按兩秒開啟家長模式">🔒</button></header>
+<header><h1>🌍 世界認字大冒險 <small class="version">V6.4</small></h1><button class="icon" id="sound" aria-label="聲音開關">🔊</button><button class="icon" id="passportOpen" aria-label="打開旅行護照" title="旅行護照">📕</button><button class="icon" id="lock" aria-label="長按兩秒開啟家長模式" title="長按兩秒開啟家長模式">🔒</button></header>
 <div class="card" id="top"><div id="place"></div><small id="progress"></small><div class="bar" role="progressbar" aria-label="全部三輪完成進度" aria-valuemin="0" aria-valuemax="3150" aria-valuenow="0"><div id="bar"></div></div><button id="atlasOpen">🗺️ 世界探索地圖</button></div>
 <div class="card" id="intro"><div class="map"><canvas id="introGlobe" width="600" height="230" aria-label="目前站點在地球上的位置"></canvas></div><div id="flag"></div><h2 id="country"></h2><div id="countryEn"></div><div class="continent-pill" id="introContinent"></div><p id="fact"></p><button class="secondary" id="introVoice">🔊 聽完整站點介紹</button><button class="primary start" id="start">開始闖關 ▶</button><div class="explore" id="introProfile"></div><button class="primary start" id="startAfterExplore">開始闖關 ▶</button></div>
 <div class="card" id="game" hidden><h3 id="stage"></h3><div id="stars" class="stars"></div><p id="hint"></p><div id="picture"></div><button class="secondary" id="hear">🔊 聽題目</button><div id="audioHint" class="audioHint" hidden></div><div id="choices"></div><p id="status" aria-live="polite"></p><p id="zhuyin" hidden></p><button class="primary" id="next" hidden>下一題 ➜</button></div>
 <div class="card" id="end" hidden><div class="award">🏆</div><h2>環遊世界成功！</h2><p>三輪、126 站、630 關、3,150 題全部完成！</p><p>你已經環遊世界三次！歡迎回到亞洲・台灣。</p><div class="explore" id="endProfile"></div><button class="secondary" id="endVoice">🔊 聽台灣介紹</button><button class="primary" id="endReview">複習台灣</button></div>
 </main>
-<div id="celebrate" class="overlay" hidden><article><div class="award" id="awardIcon">🏅</div><h2 id="awardTitle"></h2><p id="awardText"></p><button class="primary" id="awardNext"></button></article></div>
+<div id="celebrate" class="overlay" hidden><article><div class="award" id="awardIcon">🏅</div><div id="awardStamp" hidden></div><h2 id="awardTitle"></h2><p id="awardText"></p><button class="primary" id="awardNext"></button></article></div>
 <div id="flight" class="overlay" hidden><article class="flightbox" role="dialog" aria-modal="true" aria-labelledby="flightHeader">
 <div class="flight-label"><span>🌍 環球旅行</span><span id="flightRound"></span></div>
 <h2 id="flightHeader">✈️ 準備出發</h2>
 <div id="route"><div class="route-ticket origin"><span class="route-caption">出發地</span><span id="fromFlag" class="route-flag"></span><strong id="from"></strong><small id="fromEn"></small><span id="fromContinent" class="route-continent"></span></div><span class="route-arrow" aria-hidden="true">✈</span><div class="route-ticket destination"><span class="route-caption">目的地</span><span id="toFlag" class="route-flag"></span><strong id="to"></strong><small id="toEn"></small><span id="toContinent" class="route-continent"></span></div></div>
-<div id="flightCinema" data-phase="takeoff" aria-hidden="true"><span class="cloud">☁️</span><span class="cloud c2">☁️</span><span class="cloud c3">☁️</span><span class="runway"></span><span class="jet">✈️</span></div><div id="flightCanvasWrap"><canvas id="flightCanvas" width="600" height="350" aria-label="搭飛機沿著地球飛行"></canvas><span class="map-tag" id="mapTag"></span></div>
+<div id="flightCinema" data-phase="takeoff" aria-hidden="true"><canvas id="flightScene" width="800" height="235"></canvas><div id="arrivalStamp" hidden></div></div><div id="flightCanvasWrap"><canvas id="flightCanvas" width="600" height="350" aria-label="搭飛機沿著地球飛行"></canvas><span class="map-tag" id="mapTag"></span></div>
 <div class="overview"><canvas id="routeMap" width="600" height="212" aria-label="世界航線總覽"></canvas><div class="route-legend"><span><i class="dot from-dot"></i>出發</span><span><i class="dot to-dot"></i>抵達</span><span id="flightDistance"></span></div></div>
 <div id="flightStatus" aria-live="polite"></div><div class="flight-meter" aria-hidden="true"><div id="flightMeter"></div></div>
 <div class="flight-actions"><button class="secondary" id="skip">跳過飛行 ➜</button></div></article></div>
-<div id="passport" class="overlay" hidden><article class="passport-box" role="dialog" aria-modal="true" aria-labelledby="passportTitle"><div class="passport-head"><h2 id="passportTitle">📕 Lilio 的旅行護照</h2><button class="icon" id="passportClose" aria-label="關閉護照">✕</button></div><p id="passportCount"></p><div id="passportContent"></div></article></div>
+<div id="passport" class="overlay" hidden><article class="passport-box" role="dialog" aria-modal="true" aria-labelledby="passportTitle"><div class="passport-head"><h2 id="passportTitle">📕 Lilio 的旅行護照</h2><button class="icon" id="passportClose" aria-label="關閉護照">✕</button></div><p id="passportCount"></p><p class="passport-disclaimer">虛擬旅行收藏・非官方旅行文件</p><div id="passportContent"></div></article></div>
 <div id="atlas" class="overlay" hidden><article class="atlas-panel" role="dialog" aria-modal="true" aria-labelledby="atlasTitle"><div class="atlas-head"><h2 id="atlasTitle">🗺️ 世界探索地圖</h2><button class="icon" id="atlasClose" aria-label="關閉探索地圖">✕</button></div><div id="atlasContent"></div></article></div>
 <div id="wrongPractice" class="overlay" hidden><article class="error-review" role="dialog" aria-modal="true" aria-labelledby="wrongTitle"><h2 id="wrongTitle">📝 錯題複習</h2><p id="wrongStatus"></p><p class="error-prompt" id="wrongPrompt"></p><button class="secondary" id="wrongHear">🔊 聽題目</button><div class="error-options" id="wrongOpts"></div><p id="wrongFeedback" aria-live="polite"></p><p id="wrongHint"></p><button class="primary" id="wrongNext" hidden>下一題 ➜</button><button class="secondary" id="closeWrongPractice">返回家長模式</button></article></div>
 <div id="parent" class="overlay" hidden><article><h2>🔒 家長模式</h2><p class="parentstats" id="stats"></p><label for="reviewList">複習已完成站點</label><p><select id="reviewList"></select></p><button class="secondary" id="review">開始複習</button><button class="secondary" id="backTrip" hidden>返回主線</button><button class="secondary" id="wrongPracticeBtn">📝 複習答錯的字詞</button><section class="parent-settings"><h3>🔊 語音設定</h3><label for="voiceZh">中文聲音</label><select id="voiceZh"></select><label for="voiceEn">英文聲音</label><select id="voiceEn"></select><label for="speechRate">朗讀速度 <span id="speechRateLabel"></span></label><input type="range" id="speechRate" min="0.65" max="1.1" step="0.01"><small>可選聲音依裝置語音服務而異。</small><button class="secondary" id="voiceTest">試聽</button></section><button class="secondary" id="reset">清除新版進度</button><button class="primary" id="closeParent">返回遊戲</button></article></div>
@@ -246,6 +284,58 @@ function renderProfile(el,n){
  renderGeo(el,n);
 }
 function visited(n){return state.finished||n<state.place||(n===state.place&&state.index===25)}
+// Original fictional travel keepsakes; never copy actual border-control marks.
+const STAMP_PALETTES=[
+ ['#8a3829','#fff1d9'],['#24518a','#e6f0ff'],['#805018','#fff0d0'],['#286b51','#e4f7e8'],
+ ['#6e397f','#f5e9ff'],['#176678','#dff8fa'],['#405a82','#edf3ff']
+];
+const STAMP_ICONS={0:'🧋',12:'🐪',18:'🗽',31:'🐦',46:'🏯',53:'🌌',55:'🍫',60:'🎵',86:'🍵',90:'🦌',91:'🌲',94:'🦬',101:'🏜️',113:'🌈'};
+function stampGroup(n){return Math.floor((n%42)/6)}
+function stampCode(n){return 'W'+String(n+1).padStart(3,'0')}
+function stampDate(n){return state.stampDates[n]||''}
+function localDate(){const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+function cleanStampDates(raw){
+ const out={};if(!raw||typeof raw!=='object'||Array.isArray(raw))return out;
+ for(const [key,value] of Object.entries(raw)){
+  const n=Number(key);if(!Number.isInteger(n)||String(n)!==key||n<0||n>=DATA.length||typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))continue;
+  const d=new Date(value+'T00:00:00Z');if(!Number.isFinite(+d)||d.toISOString().slice(0,10)!==value)continue;
+  if(visited(n))out[n]=value;
+ }return out;
+}
+function setStampColors(el,n){const [ink,paper]=STAMP_PALETTES[stampGroup(n)];el.style.setProperty('--stamp-ink',ink);el.style.setProperty('--stamp-paper',paper)}
+function makeTravelStamp(n,mode='earned'){
+ const p=DATA[n],locked=mode==='locked',el=makeEl('span','travel-stamp shape-'+(n%6)+(locked?' stamp-locked':'')+(mode==='arrival'?' stamp-arrival':''));setStampColors(el,n);
+ const id=stampCode(n);
+ el.setAttribute('aria-hidden','true');
+ el.append(makeEl('span','stamp-series',p.continent+' · '+roundName(n)),makeEl('span','stamp-picture',locked?'🔒':(STAMP_ICONS[n]||PROFILES[n][1])),makeEl('span','stamp-country',p.name),makeEl('span','stamp-en',p.en),makeEl('span','stamp-serial','ADVENTURE · '+id));
+ return el
+}
+function dateCaption(n){return stampDate(n)?'收藏日：'+stampDate(n):'已收藏・舊版未記錄日期'}
+function roundEarned(r){return DATA.slice(r*42,r*42+42).every((_,j)=>visited(r*42+j))}
+function roundMedals(){return [0,1,2].filter(roundEarned).length}
+function makeAchievement(base,kind,earned){
+ const round=kind==='round',total=round?42:6,done=DATA.slice(base,base+total).filter((_,i)=>visited(base+i)).length;
+ const el=makeEl('div','achievement-stamp '+(round?'round-achievement':'continent-achievement')+(earned?' earned':' locked-achievement'));
+ if(!round)setStampColors(el,base);
+ const mark=makeEl('span','achievement-symbol',earned?(round?'🏆':'✦'):'🔒');
+ mark.setAttribute('aria-hidden','true');
+ const detail=makeEl('span','achievement-copy'),name=round?roundName(base)+'環球成就章':DATA[base].continent+'探索勳章';
+ detail.append(makeEl('strong','',name),makeEl('small','',earned?'已收藏'+(stampDate(base+total-1)?' · '+stampDate(base+total-1):''):'完成 '+done+' / '+total+' 站解鎖'));
+ el.append(mark,detail);return el
+}
+function renderAwardStamp(country){
+ const el=$('awardStamp');el.replaceChildren();el.hidden=!country||reviewing;$('awardIcon').hidden=country&&!reviewing;
+ if(el.hidden)return;
+ const stamp=makeTravelStamp(place);stamp.classList.add('stamp-impression');
+ el.append(stamp,makeEl('small','stamp-date',dateCaption(place)));
+ if(place%6===5)el.append(makeAchievement(place-5,'continent',true));
+ if(place%42===41)el.append(makeAchievement(place-41,'round',true));
+}
+function renderArrivalStamp(n,last){
+ const el=$('arrivalStamp');el.replaceChildren();const stamp=makeTravelStamp(n,'arrival');stamp.classList.add('stamp-impression');
+ el.append(stamp,makeEl('span','arrival-copy',last?'環球旅行完成！':'完成本站即可收藏'));el.hidden=false
+}
+
 let passportRound=0;
 function openPassport(){
  stopSpeech();passportRound=Math.min(2,Math.floor((state.finished?125:state.place)/42));$('passport').hidden=false;drawPassport();
@@ -253,11 +343,11 @@ function openPassport(){
 function closePassport(){stopSpeech();$('passport').hidden=true;$('passportOpen').focus()}
 function drawPassport(){
  stopSpeech();const c=$('passportContent');c.replaceChildren();
- $('passportCount').textContent='已集滿 '+DATA.filter((_,i)=>visited(i)).length+' / '+DATA.length+' 枚紀念章 · ⭐ '+geoCount()+' / 126 · 🏅 '+explorationMedals()+' / 21';
+ $('passportCount').textContent='已集滿 '+DATA.filter((_,i)=>visited(i)).length+' / '+DATA.length+' 枚紀念章 · ⭐ '+geoCount()+' / 126 · 🏅 '+explorationMedals()+' / 21 · 🏆 '+roundMedals()+' / 3';
  const tabs=makeEl('div','passport-tabs');
- for(let r=0;r<3;r++){const b=makeEl('button','',roundName(r*42));b.setAttribute('aria-pressed',String(r===passportRound));b.onclick=()=>{passportRound=r;drawPassport()};tabs.append(b)}c.append(tabs);
- for(let k=0;k<7;k++){const base=passportRound*42+k*6,section=makeEl('div','passport-section'),grid=makeEl('div','passport-grid');const completed=DATA.slice(base,base+6).filter((_,i)=>visited(base+i)).length;section.append(makeEl('h3','',DATA[base].continent+' · '+DATA[base].continentEn+'　'+completed+'/6'));const medal=makeEl('div','medal-row');medal.append(makeEl('span',completed===6?'medal-earned':'',completed===6?'🏅 已獲得'+DATA[base].continent+'探索勳章':'🔒 完成六站即可獲得洲際勳章'));section.append(medal);
- for(let i=base;i<base+6;i++){const p=DATA[i],ok=visited(i),b=makeEl('button','stamp');b.disabled=!ok;b.setAttribute('aria-label',p.name+(ok?'，已解鎖，重看介紹':'，尚未解鎖'));b.append(makeEl('span','stamp-flag',ok?p.flag:'🔒'),makeEl('span','',p.name),makeEl('span','stamp-art',ok?PROFILES[i][1]:'·'),makeEl('small','',ok?'✓ 已蓋章':'尚未解鎖'),makeEl('span','stamp-extra',state.geoStars[i]?'⭐ 地理星星':''));b.onclick=()=>showPassportDetail(i);grid.append(b)}section.append(grid);c.append(section)}
+ for(let r=0;r<3;r++){const b=makeEl('button','',roundName(r*42));b.setAttribute('aria-pressed',String(r===passportRound));b.onclick=()=>{passportRound=r;drawPassport()};tabs.append(b)}c.append(tabs,makeAchievement(passportRound*42,'round',roundEarned(passportRound)));
+ for(let k=0;k<7;k++){const base=passportRound*42+k*6,section=makeEl('div','passport-section'),grid=makeEl('div','passport-grid');const completed=DATA.slice(base,base+6).filter((_,i)=>visited(base+i)).length;section.append(makeEl('h3','',DATA[base].continent+' · '+DATA[base].continentEn+'　'+completed+'/6'));section.append(makeAchievement(base,'continent',completed===6));
+ for(let i=base;i<base+6;i++){const p=DATA[i],ok=visited(i),b=makeEl('button','stamp');b.disabled=!ok;b.setAttribute('aria-label',p.name+(ok?'，已收藏，'+dateCaption(i)+'，重看介紹':'，尚未解鎖'));b.append(makeTravelStamp(i,ok?'earned':'locked'),makeEl('small','stamp-date',ok?dateCaption(i):'尚未解鎖'),makeEl('span','stamp-extra',ok&&state.geoStars[i]?'⭐ 地理星星':''));b.onclick=()=>showPassportDetail(i);grid.append(b)}section.append(grid);c.append(section)}
  $('passport').querySelector('article').scrollTop=0;
 }
 function showPassportDetail(n){
@@ -266,13 +356,13 @@ function showPassportDetail(n){
  const map=makeEl('canvas');map.width=600;map.height=230;map.setAttribute('aria-label',p.name+'的位置');
  const location=makeEl('div','continent-pill',p.continent+' · '+p.continentEn),explore=makeEl('div','explore'),listen=makeEl('button','primary','🔊 重聽完整介紹');
  listen.onclick=()=>speakProfile(n);
- detail.append(back,map,makeEl('div','detail-flag',p.flag),makeEl('h3','',p.name),makeEl('div','',p.en),location,makeEl('p','',p.fact),explore,listen);c.replaceChildren(detail);renderProfile(explore,n);globe(map,p,1,p);$('passport').querySelector('article').scrollTop=0;
+ detail.append(back,makeTravelStamp(n),makeEl('p','stamp-date',dateCaption(n)),map,makeEl('div','detail-flag',p.flag),makeEl('h3','',p.name),makeEl('div','',p.en),location,makeEl('p','',p.fact),explore,listen);c.replaceChildren(detail);renderProfile(explore,n);globe(map,p,1,p);$('passport').querySelector('article').scrollTop=0;
 }
 
 const $=id=>document.getElementById(id), KEY='worldWordAdventureV5', OLD_KEY='worldWordAdventureV4', TOTAL=DATA.length*25, LAST=DATA.length-1, roundOf=p=>Math.floor(p/42), roundName=p=>['第一輪','第二輪','第三輪'][roundOf(p)];
-const defaults=()=>({place:0,index:0,finished:false,first:0,attempts:0,errors:{},muted:false,geoStars:{},wrongPracticed:{},voiceZH:'',voiceEN:'',speechRate:.82});
+const defaults=()=>({place:0,index:0,finished:false,first:0,attempts:0,errors:{},muted:false,geoStars:{},stampDates:{},wrongPracticed:{},voiceZH:'',voiceEN:'',speechRate:.82});
 let state=defaults();try{const valid=(s,max)=>s&&Number.isInteger(s.place)&&s.place>=0&&s.place<max&&Number.isInteger(s.index)&&s.index>=0&&s.index<=25;const s=JSON.parse(localStorage.getItem(KEY)||'null');if(valid(s,DATA.length)){state={...state,...s}}else{const old=JSON.parse(localStorage.getItem(OLD_KEY)||'null');if(valid(old,42)){state={...state,...old};if(old.finished){state.place=42;state.index=0;state.finished=false}localStorage.setItem(KEY,JSON.stringify(state))}}}catch{}
-state.geoStars=state.geoStars&&typeof state.geoStars==='object'?state.geoStars:{};state.wrongPracticed=state.wrongPracticed&&typeof state.wrongPracticed==='object'?state.wrongPracticed:{};state.speechRate=Math.max(.65,Math.min(1.1,Number(state.speechRate)||.82));
+state.stampDates=cleanStampDates(state.stampDates);state.geoStars=state.geoStars&&typeof state.geoStars==='object'?state.geoStars:{};state.wrongPracticed=state.wrongPracticed&&typeof state.wrongPracticed==='object'?state.wrongPracticed:{};state.speechRate=Math.max(.65,Math.min(1.1,Number(state.speechRate)||.82));
 let place=state.place,index=state.index,reviewing=false,answered=false,missed=false,hold=null,current=null,anim=null,flightEnd=null,activeScreen='intro',speechToken=0,autoTimer=null,audioContext;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
 function sync(){if(!reviewing){state.place=place;state.index=index;save()}}
@@ -352,11 +442,11 @@ for(const o of opts){let b=document.createElement('button');b.className=o.kind;b
 function choose(o,b){if(answered||!current)return;if(!o.correct){if(!missed&&!reviewing){state.attempts++;state.errors[current.word]=(state.errors[current.word]||0)+1;save()}missed=true;b.disabled=true;b.classList.add('wrong');if(current.zhuyin){$('zhuyin').textContent='注音提示：'+current.zhuyin;$('zhuyin').hidden=false}playFeedback('retry');return}
 answered=true;if(!missed&&!reviewing){state.attempts++;state.first++;save()}stopSpeech();b.classList.add('correct');[...$('choices').children].forEach(x=>x.disabled=true);$('stars').textContent='⭐'.repeat(index%5+1)+'☆'.repeat(4-index%5);$('stars').classList.remove('spark');void $('stars').offsetWidth;$('stars').classList.add('spark');$('zhuyin').textContent=current.zhuyin;$('zhuyin').hidden=!current.zhuyin;playFeedback('good',current.word);$('next').textContent=index%5===4?'領取星星 ⭐':'下一題 ➜';$('next').hidden=false}
 function confetti(){const c=$('confetti');c.replaceChildren();for(let i=0;i<23;i++){let a=document.createElement('i');a.textContent=['⭐','✨','🎊'][i%3];a.style.left=Math.random()*100+'%';a.style.animationDelay=Math.random()*.35+'s';c.append(a)}setTimeout(()=>c.replaceChildren(),1900)}
-function showAward(country){stopSpeech();const p=DATA[place];$('celebrate').hidden=false;$('awardIcon').textContent=country?'🏅':'🌟';$('awardTitle').textContent=country?'恭喜完成'+p.name+'！':'第 '+Math.floor(index/5)+' 關成功！';$('awardText').textContent=country?(place%42===41&&!reviewing?roundName(place)+'完成！'+(place===LAST?'準備回家！':'下一輪前往新的站點！'):'五關 25 題全部答對！'): '集滿五顆星星！';if(country&&!reviewing&&place%6===5)$('awardText').textContent+=' 🏅 獲得'+p.continent+'探索勳章！';$('awardNext').textContent=country?(reviewing?'返回主線':place===LAST?'✈️ 飛回台灣':'✈️ 飛往'+DATA[place+1].name):'前往下一關 ➜';$('awardNext').onclick=()=>{$('celebrate').hidden=true;if(!country){renderQuestion();return}if(reviewing){returnTrip();return}startFlight()};confetti();chime()}
-function next(){if(!answered)return;answered=false;index++;sync();if(index%5===0)showAward(index===25);else renderQuestion()}
+function showAward(country){stopSpeech();const p=DATA[place];$('celebrate').hidden=false;$('awardIcon').textContent=country?'🏅':'🌟';renderAwardStamp(country);$('awardTitle').textContent=country?'恭喜完成'+p.name+'！':'第 '+Math.floor(index/5)+' 關成功！';$('awardText').textContent=country?(place%42===41&&!reviewing?roundName(place)+'完成！'+(place===LAST?'準備回家！':'下一輪前往新的站點！'):'五關 25 題全部答對！'): '集滿五顆星星！';if(country&&!reviewing&&place%6===5)$('awardText').textContent+=' 🏅 獲得'+p.continent+'探索勳章！';$('awardNext').textContent=country?(reviewing?'返回主線':place===LAST?'✈️ 飛回台灣':'✈️ 飛往'+DATA[place+1].name):'前往下一關 ➜';$('awardNext').onclick=()=>{$('celebrate').hidden=true;if(!country){renderQuestion();return}if(reviewing){returnTrip();return}startFlight()};confetti();chime()}
+function next(){if(!answered)return;answered=false;index++;if(index===25&&!reviewing&&!visited(place)&&!stampDate(place))state.stampDates[place]=localDate();sync();if(index%5===0)showAward(index===25);else renderQuestion()}
 function start(){if(index>=25){showAward(true);return}renderQuestion()}
-function reset(){if(!confirm('確定清除 V5 的練習紀錄並由台灣重新出發？舊版紀錄不會受到影響。'))return;stopSpeech();const {muted,voiceZH,voiceEN,speechRate}=state;state={...defaults(),muted,voiceZH,voiceEN,speechRate};save();place=0;index=0;reviewing=false;$('parent').hidden=true;$('celebrate').hidden=true;showIntro()}
-function showParent(){stopSpeech();const error=Object.entries(state.errors).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([w,n])=>w+'（'+n+'次）').join('、');$('stats').textContent='首次答對率：'+(state.attempts?Math.round(state.first/state.attempts*100)+'%':'尚無紀錄')+'\n已答題數：'+state.attempts+'\n已完成新題：'+(state.finished?TOTAL:state.place*25+state.index)+' / '+TOTAL+'\n地理探索星星：'+geoCount()+' / 126\n洲際勳章：'+explorationMedals()+' / 21\n已複習不同錯題：'+Object.keys(state.wrongPracticed).length+'\n\n需要加強：'+(error||'目前沒有');$('reviewList').replaceChildren();const max=state.finished?LAST:state.place-(state.index===25?0:1);for(let i=0;i<=max;i++){let o=document.createElement('option');o.value=i;o.textContent=roundName(i)+'・'+DATA[i].flag+' '+DATA[i].name;$('reviewList').append(o)}$('review').disabled=max<0;$('reviewList').disabled=max<0;$('backTrip').hidden=!reviewing;populateVoiceSettings();$('parent').hidden=false}
+function reset(){if(!confirm('確定清除這個版本的練習紀錄、印章與收藏日期，並由台灣重新出發？V4 舊版紀錄不受影響。'))return;stopSpeech();const {muted,voiceZH,voiceEN,speechRate}=state;state={...defaults(),muted,voiceZH,voiceEN,speechRate};save();place=0;index=0;reviewing=false;$('parent').hidden=true;$('celebrate').hidden=true;showIntro()}
+function showParent(){stopSpeech();const error=Object.entries(state.errors).sort((a,b)=>b[1]-a[1]).slice(0,10).map(([w,n])=>w+'（'+n+'次）').join('、');$('stats').textContent='首次答對率：'+(state.attempts?Math.round(state.first/state.attempts*100)+'%':'尚無紀錄')+'\n已答題數：'+state.attempts+'\n已完成新題：'+(state.finished?TOTAL:state.place*25+state.index)+' / '+TOTAL+'\n地理探索星星：'+geoCount()+' / 126\n洲際勳章：'+explorationMedals()+' / 21\n環球成就章：'+roundMedals()+' / 3\n已複習不同錯題：'+Object.keys(state.wrongPracticed).length+'\n\n需要加強：'+(error||'目前沒有');$('reviewList').replaceChildren();const max=state.finished?LAST:state.place-(state.index===25?0:1);for(let i=0;i<=max;i++){let o=document.createElement('option');o.value=i;o.textContent=roundName(i)+'・'+DATA[i].flag+' '+DATA[i].name;$('reviewList').append(o)}$('review').disabled=max<0;$('reviewList').disabled=max<0;$('backTrip').hidden=!reviewing;populateVoiceSettings();$('parent').hidden=false}
 function returnTrip(){stopSpeech();reviewing=false;place=state.place;index=state.index;$('parent').hidden=true;if(state.finished)showEnd();else showIntro()}
 function startReview(n){reviewing=true;place=n;index=0;$('parent').hidden=true;showIntro()}
 $('introVoice').onclick=introSpeech;$('endVoice').onclick=()=>speakProfile(0);$('passportOpen').onclick=openPassport;$('passportClose').onclick=closePassport;$('start').onclick=start;$('startAfterExplore').onclick=start;$('hear').onclick=hear;$('next').onclick=next;$('sound').onclick=()=>{state.muted=!state.muted;save();soundIcon();if(state.muted){stopSpeech();if(activeScreen==='game'&&current?.type==='audio')fallback()}else{if(activeScreen==='game'&&current?.type==='audio'&&!answered){$('picture').textContent='🔊';$('picture').className='';$('audioHint').hidden=true;hear()}else tone(660)}};
@@ -421,11 +511,70 @@ function drawOverview(source,dest,t){
  function dot(p,c){const x=xx(p.lon),y=yy(p.lat);ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fillStyle=c;ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=2;ctx.stroke()}
  dot(source,'#55bcff');dot(dest,'#ffbf5d');const pos=between(source,dest,t);ctx.font='20px system-ui';ctx.textAlign='center';ctx.fillText('✈️',xx(pos.lon),clamp(yy(pos.lat)-7,18,H-4))
 }
+// All scenery drawn locally; stylised airport scenes, not representations of actual airports.
+const FLIGHT_SKIES=[
+ ['#519cca','#e7f9ff','#85b26e','#40836d'],['#638bc5','#f3e5e4','#a1b788','#648d83'],
+ ['#e1a457','#fff2cc','#d9b46d','#b68451'],['#4b9bd1','#e7f9ff','#a0bfa2','#5c9a83'],
+ ['#49aebb','#e1f9f1','#83bf89','#427c70'],['#399ac9','#dcf9ff','#80c4ab','#3f9dba'],
+ ['#8aafd8','#edf8ff','#e4f5ff','#a2c2dd']
+];
+function scenePoly(ctx,points,fill){ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fillStyle=fill;ctx.fill()}
+function sceneEllipse(ctx,x,y,rx,ry,fill){ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill()}
+function sceneCloud(ctx,x,y,s,alpha){
+ ctx.save();ctx.globalAlpha=alpha;ctx.translate(x,y);ctx.scale(s,s);
+ sceneEllipse(ctx,0,8,41,13,'#fff');sceneEllipse(ctx,-22,0,18,13,'#fff');sceneEllipse(ctx,4,-10,24,21,'#fff');sceneEllipse(ctx,27,1,21,14,'#fff');ctx.restore()
+}
+function scenePlane(ctx,x,y,scale,angle,airborne){
+ ctx.save();ctx.translate(x,y);ctx.rotate(angle);ctx.scale(scale,scale);
+ if(!airborne){sceneEllipse(ctx,-8,34,77,5,'#102d4640');for(const xx of [-29,34]){ctx.fillStyle='#364857';ctx.fillRect(xx,15,4,12);sceneEllipse(ctx,xx+2,28,7,7,'#233b4a')}}
+ // Far swept wing, vertical tail, and fuselage.
+ scenePoly(ctx,[[-13,-11],[-48,-38],[-32,-40],[34,-12]],'#b3d5e5');
+ scenePoly(ctx,[[-70,-9],[-87,-44],[-64,-42],[-40,-10]],'#f3c95c');
+ ctx.beginPath();ctx.moveTo(-85,-9);ctx.lineTo(57,-12);ctx.quadraticCurveTo(90,-10,100,5);ctx.quadraticCurveTo(88,19,46,19);ctx.lineTo(-66,17);ctx.quadraticCurveTo(-91,15,-85,-9);ctx.closePath();ctx.fillStyle='#f9feff';ctx.fill();
+ ctx.fillStyle='#1b6e9e';ctx.fillRect(-67,7,136,5);
+ scenePoly(ctx,[[-14,9],[-48,47],[-24,51],[44,17]],'#d2eaf6');
+ sceneEllipse(ctx,-6,31,19,9,'#28587b');sceneEllipse(ctx,7,31,8,7,'#88b5d1');
+ scenePoly(ctx,[[64,-8],[80,-5],[90,3],[64,2]],'#214b68');
+ for(let i=0;i<7;i++){sceneEllipse(ctx,-48+i*14,-1,4.2,3.5,'#5488a8')}
+ sceneEllipse(ctx,-66,4,2.5,2.5,'#fd826f');ctx.restore()
+}
+function drawFlightScene(phase,u,source,dest){
+ const canvas=$('flightScene'),ctx=canvas.getContext('2d'),W=canvas.width,H=canvas.height;
+ const cruise=phase==='cruise',landing=phase==='landing',arrived=phase==='arrived',p=(landing||arrived)?dest:source;
+ const group=stampGroup(DATA.indexOf(p)),[top,bottom,ground,hill]=FLIGHT_SKIES[group];
+ u=clamp(u,0,1);const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,cruise?'#2368aa':top);sky.addColorStop(1,cruise?'#c6efff':bottom);ctx.fillStyle=sky;ctx.fillRect(0,0,W,H);
+ sceneEllipse(ctx,690,45,25,25,'#fff7ca');
+ const shift=cruise?u*W*.85:u*55;
+ for(let i=0;i<5;i++){const x=((i*195+90-shift+W+120)%(W+160))-60;sceneCloud(ctx,x,35+(i%3)*24,.55+(i%2)*.18,.78)}
+ if(cruise){
+  for(let i=0;i<6;i++)sceneCloud(ctx,((i*155+110-u*W*1.25+W*2)%(W+180))-90,190+(i%2)*28,1.2+(i%3)*.22,.72);
+  // Contrails behind the plane, and a drifting cloud layer below.
+  ctx.strokeStyle='#f7feffba';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(75,105);ctx.quadraticCurveTo(200,105,345,110);ctx.stroke();
+  ctx.strokeStyle='#ffffff66';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(30,115);ctx.quadraticCurveTo(210,115,350,120);ctx.stroke();
+  scenePlane(ctx,430+Math.sin(u*Math.PI)*30,98+Math.sin(u*9)*7,1.14,-.035,true);
+ }else{
+  const off=phase==='takeoff'?u*60:landing?(1-u)*60:0;
+  scenePoly(ctx,[[0,145],[0,118],[70,84],[135,123],[213,70],[290,125],[368,91],[464,132],[540,78],[640,115],[735,69],[800,114],[800,160]],hill);
+  scenePoly(ctx,[[0,148],[110,120],[208,151],[330,109],[460,150],[600,112],[800,147],[800,188],[0,188]],ground);
+  if(group===6){scenePoly(ctx,[[130,123],[213,70],[260,114],[216,101],[193,116]],'#f8feff');scenePoly(ctx,[[658,106],[735,69],[777,100],[733,90],[712,105]],'#fff')}
+  ctx.fillStyle=ground;ctx.fillRect(0,146,W,H-146);
+  // Stylised glass terminal and control tower, separate from the runway.
+  ctx.fillStyle='#dae8ed';ctx.fillRect(44-off,112,215,46);ctx.fillStyle='#426c83';ctx.fillRect(42-off,106,219,7);
+  for(let i=0;i<10;i++){ctx.fillStyle=i%2?'#79a3b4':'#527f9b';ctx.fillRect(51+i*20-off,121,15,22)}
+  ctx.fillStyle='#d7e3e9';ctx.fillRect(672-off,82,15,72);ctx.fillStyle='#365f78';ctx.fillRect(658-off,74,43,19);ctx.fillStyle='#f7d77c';ctx.fillRect(675-off,66,4,8);
+  ctx.fillStyle='#435967';ctx.fillRect(0,180,W,H-180);ctx.fillStyle='#dce4e4';ctx.fillRect(0,181,W,3);
+  for(let i=0;i<9;i++){const x=((i*100-u*150+900)%900)-50;ctx.fillStyle='#f5eee1';ctx.fillRect(x,218,54,4);ctx.fillStyle='#ffe7a4';ctx.fillRect(x,174,8,4)}
+  if(phase==='takeoff'){scenePlane(ctx,125+u*490,147-u*u*94,1.00,-u*.2,u>.12)}
+  else if(landing){scenePlane(ctx,145+u*475,62+u*85,1.04,(1-u)*-.15,u<.92)}
+  else{scenePlane(ctx,627,147,1.04,0,false)}
+ }
+}
+
 function startFlight(){
  if(flightEnd)return;
  stopSpeech();
  const source=DATA[place],last=place===LAST,dest=DATA[last?0:place+1],destIndex=last?0:place+1,cross=source.continent!==dest.continent,dist=routeDistance(source,dest),degrees=dist/6371/rad,mid=between(source,dest,.5);
- $('flight').hidden=false;
+ $('flight').hidden=false;$('arrivalStamp').hidden=true;$('arrivalStamp').replaceChildren();
  $('flightRound').textContent=last?'回到台灣':roundName(destIndex)+'・第 '+(destIndex%42+1)+' 站';
  for(const [prefix,p] of [['from',source],['to',dest]]){$(prefix+'Flag').textContent=p.flag;$(prefix).textContent=p.name;$(prefix+'En').textContent=p.en;$(prefix+'Continent').textContent=p.continent+' · '+p.continentEn}
  $('flightDistance').textContent='直線距離約 '+Math.round(dist/10)*10+' km';
@@ -433,17 +582,17 @@ function startFlight(){
  const routeName=source.continent+'・'+source.name+' → '+dest.continent+'・'+dest.name;
  let phase='',done=false,arrivalTimer=null;
  function setPhase(key,title,status,tag){if(phase===key)return;phase=key;$('flightHeader').textContent=title;$('flightStatus').textContent=status;$('mapTag').textContent=tag;$('flightCinema').setAttribute('data-phase',key)}
- const finish=()=>{if(done)return;done=true;if(anim)cancelAnimationFrame(anim);clearTimeout(arrivalTimer);anim=null;$('flight').hidden=true;flightEnd=null;stopSpeech();if(last){state.finished=true;place=0;index=0;sync();showEnd();confetti();chime();talk([['恭喜你完成三輪七大洲大冒險，回到亞洲台灣！','zh-TW'],...profileParts(0)])}else{place++;index=0;sync();showIntro(true);confetti();chime()}window.scrollTo(0,0)};
+ const finish=()=>{if(done)return;done=true;if(anim)cancelAnimationFrame(anim);clearTimeout(arrivalTimer);anim=null;$('flight').hidden=true;$('arrivalStamp').hidden=true;flightEnd=null;stopSpeech();if(last){state.finished=true;place=0;index=0;sync();showEnd();confetti();chime();talk([['恭喜你完成三輪七大洲大冒險，回到亞洲台灣！','zh-TW'],...profileParts(0)])}else{place++;index=0;sync();showIntro(true);confetti();chime()}window.scrollTo(0,0)};
  flightEnd=finish;
  function arrive(){
   if(done)return;
   setPhase('arrived','🎉 抵達 '+dest.name,'歡迎來到'+dest.continent+'・'+dest.name+'！','抵達目的地');
-  $('flightMeter').style.width='100%';globe($('flightCanvas'),dest,1.7,source,dest,1);drawOverview(source,dest,1);
+  $('flightMeter').style.width='100%';globe($('flightCanvas'),dest,1.7,source,dest,1);drawOverview(source,dest,1);drawFlightScene('arrived',1,source,dest);renderArrivalStamp(destIndex,last);
   // Give the destination and its continent a readable landing moment before exploration.
   tone(660,.18);tone(880,.25,.18);arrivalTimer=setTimeout(finish,reduced?700:1800);
  }
  setPhase('takeoff','✈️ 準備起飛','從 '+source.continent+'・'+source.name+' 出發','起飛');
- globe($('flightCanvas'),source,2.25,source,dest,0);drawOverview(source,dest,0);
+ globe($('flightCanvas'),source,2.25,source,dest,0);drawOverview(source,dest,0);drawFlightScene('takeoff',0,source,dest);
  tone(130,.45);tone(180,.5,.15);tone(230,.6,.38);
  if(reduced){arrive();return}
  talk([['我們要從'+source.continent+'的'+source.name+'，飛往'+dest.continent+'的'+dest.name+'！','zh-TW']]);
@@ -455,7 +604,7 @@ function startFlight(){
    if(t<.20){const k=t/.20;cam=between(source,degrees<55?mid:between(source,dest,.10),k);zoom=2.25-1.25*k;u=0;}
    else if(t<.81){u=(t-.20)/.61;cam=degrees<55?mid:between(source,dest,u);zoom=1;setPhase('cruise',cross?'🌍 跨洲飛行':'✈️ 洲內飛行',routeName,cross?source.continent+' → '+dest.continent:source.continent+' · 飛行中')}
    else{const k=(t-.81)/.19;cam=between(degrees<55?mid:dest,dest,k);zoom=1+.7*k;u=1;setPhase('landing','🛬 即將降落','現在抵達 '+dest.continent+'・'+dest.name,'目的地靠近中')}
-   globe($('flightCanvas'),cam,zoom,source,dest,u);drawOverview(source,dest,u);$('flightMeter').style.width=Math.round(t*100)+'%';
+   drawFlightScene(phase, t<.20?t/.20:t<.81?(t-.20)/.61:(t-.81)/.19,source,dest);globe($('flightCanvas'),cam,zoom,source,dest,u);drawOverview(source,dest,u);$('flightMeter').style.width=Math.round(t*100)+'%';
   }
   if(t<1)anim=requestAnimationFrame(frame);else arrive()
  }
