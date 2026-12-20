@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#18354b"><link rel="manifest" href="./manifest.webmanifest">
-<title>世界認字大冒險 V7.0</title><style>
+<title>世界認字大冒險 V7.1</title><style>
 *{box-sizing:border-box}body{margin:0;background:#e8f7ff;font-family:system-ui,"Noto Sans TC",sans-serif;text-align:center;color:#18354b;min-height:100dvh}main{max-width:650px;margin:auto;padding:14px 16px 24px}header{display:flex;align-items:center;gap:6px;text-align:left}h1{font-size:clamp(20px,4.8vw,28px);margin:10px 0;flex:1}button{border:0;border-radius:14px;padding:14px;margin:4px;background:#ffcf59;font:inherit;font-size:19px;font-weight:700;cursor:pointer;color:#18354b;touch-action:manipulation}button:active:not(:disabled){transform:scale(.97)}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #087fc0;outline-offset:3px}.icon{background:#d1ebf8;font-size:20px;padding:9px;line-height:1.15;margin:0;user-select:none}.card{background:white;border-radius:22px;padding:20px;margin:12px 0;box-shadow:0 4px 15px #0001}#place{font-weight:800;font-size:19px;line-height:1.4}small{color:#526779}.bar{height:8px;background:#dcebf1;border-radius:9px;overflow:hidden;margin-top:10px}.bar>div{height:100%;background:#43bb97;border-radius:9px;transition:width .3s}.map{position:relative;background:#e3f6ff;border-radius:20px;overflow:hidden;margin:-6px -6px 10px}.map canvas{display:block;width:100%;height:auto}#flag{font-size:68px;line-height:1.15;margin:6px 0}h2{font-size:29px;margin:10px 0 3px}#countryEn{font-size:20px;color:#507188;font-weight:700}#fact{font-size:19px;line-height:1.65;margin:12px 0 15px}.primary{background:#087fc0;color:white}.secondary{background:#d5efff}.start{display:block;width:100%;margin:10px 0 0}#stage{font-size:17px;margin:0;color:#456}.stars{font-size:25px;letter-spacing:4px;color:#efa625;margin:12px 0}#picture{font-size:clamp(52px,15vw,92px);min-height:100px;display:flex;align-items:center;justify-content:center;line-height:1.15;margin:8px 0;white-space:normal;overflow-wrap:anywhere}#picture.word{font-size:clamp(38px,10vw,62px);font-weight:900}#hint{font-size:19px;font-weight:700;margin:12px 0 4px}#choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:13px 0}#choices button{font-size:clamp(20px,5.7vw,31px);min-height:78px;margin:0;padding:12px 4px;overflow-wrap:anywhere;line-height:1.25;border:2px solid #ffcd52;background:#fff3c9}#choices button.pic{font-size:clamp(35px,8vw,51px);background:#f4fbff;border-color:#b2dff4;line-height:1.35;min-height:96px}#choices.pairs{grid-template-columns:1fr}#choices button.pair{display:flex;align-items:center;justify-content:center;gap:20px;font-size:23px;min-height:63px}button .pairIcon{font-size:39px}#choices button.correct{background:#b3efb9;border-color:#47b66c;opacity:1}#choices button.wrong{background:#ffe4e4;border-color:#e59d9d;opacity:.65}#zhuyin{font-size:20px;color:#24608a;margin:0 0 10px;font-weight:700}#status{min-height:28px;font-size:18px;font-weight:700;margin:12px 0;color:#35607a}#next{width:100%;margin:0}.audioHint{font-size:15px;color:#6a5c48;margin:6px 0}.overlay{position:fixed;inset:0;background:#102e4bdf;z-index:10;display:grid;place-items:center;padding:15px;overflow:auto}.overlay>article{max-width:620px;width:100%;background:white;border-radius:24px;padding:22px;box-shadow:0 15px 70px #071c32aa}.overlay[hidden],[hidden]{display:none!important}.award{font-size:80px;animation:pop .65s ease}.spark{animation:pop .45s ease}@keyframes pop{0%{transform:scale(.4)}65%{transform:scale(1.13)}100%{transform:scale(1)}}.flightbox{padding:17px!important;background:#e9f8ff!important}#flightHeader{font-size:20px;margin:5px 0}#flightCanvas{display:block;width:100%;height:auto;margin:auto;background:#d7f2ff;border-radius:17px}#route{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:18px;padding:8px 0}#flightStatus{font-size:16px;color:#365a73;min-height:24px}.tiny{font-size:13px;color:#557084;margin:10px 0}.parentstats{white-space:pre-line;text-align:left;line-height:1.8;background:#edf7ff;padding:14px;border-radius:12px}#reviewList{width:100%;font:inherit;border:1px solid #bed8e6;border-radius:9px;padding:9px}.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:12}.confetti i{position:absolute;top:-25px;animation:fall 1.5s ease-out forwards;font-style:normal;font-size:26px}@keyframes fall{to{transform:translateY(105vh) rotate(460deg);opacity:.1}}@media(max-width:430px){.card{padding:16px}#choices button{min-height:68px}button{font-size:17px;padding:12px}#route{font-size:15px}#picture{min-height:85px}.overlay>article{padding:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 #picture.reading{min-height:0;font-size:clamp(20px,4.8vw,27px);line-height:1.7;padding:14px;background:#edf7ff;border-radius:14px;text-align:left;font-weight:600}#picture.phrase{font-size:clamp(23px,6vw,36px);line-height:1.4;font-weight:800}#choices.sentences{grid-template-columns:1fr}#choices.sentences button{font-size:clamp(19px,4.5vw,25px);min-height:58px;padding:13px 12px;text-align:left;line-height:1.4}#zhuyin{overflow-wrap:anywhere}/* V6: geography-rich flight and destination explorer. */
 .version{font-size:11px;font-weight:700;color:#577e91;white-space:nowrap}
@@ -143,13 +143,17 @@
 .atlas-rounds,.passport-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
 .atlas-summary{flex-wrap:wrap}
 .atlas-pin{min-width:25px}
-#hint{white-space:pre-line}#choices.sentences button{overflow-wrap:anywhere}</style></head><body><main>
-<header><h1>🌍 世界認字大冒險 <small class="version">V7.0</small></h1><button class="icon" id="sound" aria-label="聲音開關">🔊</button><button class="icon" id="passportOpen" aria-label="打開旅行護照" title="旅行護照">📕</button><button class="icon" id="lock" aria-label="長按兩秒開啟家長模式" title="長按兩秒開啟家長模式">🔒</button></header>
-<div class="card" id="top"><div id="place"></div><small id="progress"></small><div class="bar" role="progressbar" aria-label="全部六輪完成進度" aria-valuemin="0" aria-valuemax="6300" aria-valuenow="0"><div id="bar"></div></div><button id="atlasOpen">🗺️ 世界探索地圖</button></div>
+#hint{white-space:pre-line}#choices.sentences button{overflow-wrap:anywhere}.voice-check{font-size:14px;padding:9px 12px;background:#e0f1fa;color:#1c5270}
+.voice-notice{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(92vw,480px);padding:12px 16px;border:2px solid #9ccfe6;border-radius:16px;background:#f8fdff;box-shadow:0 6px 24px #16374b30;z-index:1000;text-align:left;color:#18354b}
+.voice-notice strong{font-size:15px}.voice-notice p{margin:5px 0 7px;font-size:14px;line-height:1.5}.voice-notice button{font-size:14px;padding:9px 11px;margin:3px}.voice-notice .voice-close{float:right;background:transparent;font-size:20px;padding:2px 6px;margin:0}.voice-notice[hidden]{display:none}
+</style></head><body><main>
+<header><h1>🌍 世界認字大冒險 <small class="version">V7.1</small></h1><button class="icon" id="sound" aria-label="聲音開關">🔊</button><button class="icon" id="passportOpen" aria-label="打開旅行護照" title="旅行護照">📕</button><button class="icon" id="lock" aria-label="長按兩秒開啟家長模式" title="長按兩秒開啟家長模式">🔒</button></header>
+<div class="card" id="top"><div id="place"></div><small id="progress"></small><div class="bar" role="progressbar" aria-label="全部六輪完成進度" aria-valuemin="0" aria-valuemax="6300" aria-valuenow="0"><div id="bar"></div></div><button id="atlasOpen">🗺️ 世界探索地圖</button><button id="voiceCheck" class="voice-check">🔊 語音試聽</button></div>
 <div class="card" id="intro"><div class="map"><canvas id="introGlobe" width="600" height="230" aria-label="目前站點在地球上的位置"></canvas></div><div id="flag"></div><h2 id="country"></h2><div id="countryEn"></div><div class="continent-pill" id="introContinent"></div><p id="fact"></p><button class="secondary" id="introVoice">🔊 聽完整站點介紹</button><button class="primary start" id="start">開始闖關 ▶</button><div class="explore" id="introProfile"></div><button class="primary start" id="startAfterExplore">開始闖關 ▶</button></div>
 <div class="card" id="game" hidden><h3 id="stage"></h3><div id="stars" class="stars"></div><p id="hint"></p><div id="picture"></div><button class="secondary" id="hear">🔊 聽題目</button><div id="audioHint" class="audioHint" hidden></div><div id="choices"></div><p id="status" aria-live="polite"></p><p id="zhuyin" hidden></p><button class="primary" id="next" hidden>下一題 ➜</button></div>
 <div class="card" id="end" hidden><div class="award">🏆</div><h2>環遊世界成功！</h2><p>六輪、252 站、1,260 關、6,300 題全部完成！</p><p>你已經環遊世界六次！歡迎回到亞洲・台灣。</p><div class="explore" id="endProfile"></div><button class="secondary" id="endVoice">🔊 聽台灣介紹</button><button class="primary" id="endReview">複習台灣</button></div>
 </main>
+<aside id="voiceNotice" class="voice-notice" hidden aria-label="語音播放狀態"><button id="voiceDismiss" class="voice-close" aria-label="關閉語音提示">×</button><strong>語音播放測試</strong><p id="voiceNoticeText" role="status" aria-live="polite"></p><button id="voiceRetry" class="secondary">中文試聽</button><button id="voiceDefault" class="secondary">改用系統預設音色</button><button id="voiceTone" class="secondary">音效試聽</button></aside>
 <div id="celebrate" class="overlay" hidden><article><div class="award" id="awardIcon">🏅</div><div id="awardStamp" hidden></div><h2 id="awardTitle"></h2><p id="awardText"></p><button class="primary" id="awardNext"></button></article></div>
 <div id="flight" class="overlay" hidden><article class="flightbox" role="dialog" aria-modal="true" aria-labelledby="flightHeader">
 <div class="flight-label"><span>🌍 環球旅行</span><span id="flightRound"></span></div>
@@ -296,7 +300,16 @@ function atlasChoose(n){if(atlasState(n)==='locked'){const note=$('atlasNote');n
 }
 
 function voicesOf(lang){try{return speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lang.slice(0,2).toLowerCase()))}catch{return []}}
-function configuredVoice(lang){const key=lang.startsWith('zh')?'voiceZH':'voiceEN',name=state[key];return voicesOf(lang).find(v=>v.voiceURI===name)}
+function configuredVoice(lang){
+ const key=lang.startsWith('zh')?'voiceZH':'voiceEN',name=state[key],voices=voicesOf(lang);
+ const specified=voices.find(v=>v.voiceURI===name);if(specified)return specified;
+ const locale=v=>String(v.lang||'').toLowerCase().replace(/_/g,'-'),target=lang.toLowerCase();
+ const exact=voices.filter(v=>locale(v)===target);
+ if(exact.length)return exact.find(v=>v.localService)||exact[0];
+ // Never substitute Cantonese for Mandarin automatically.
+ const alternatives=lang.startsWith('zh')?voices.filter(v=>/^(zh-cn|zh-hans|zh-hant)(-|$)/.test(locale(v))):voices;
+ return alternatives.find(v=>v.localService)||alternatives[0];
+}
 function fillVoiceSelect(id,lang,key){
  const select=$(id);select.replaceChildren();const sys=makeEl('option','','系統預設聲音');sys.value='';select.append(sys);
  for(const v of voicesOf(lang)){const o=makeEl('option','',v.name+' ('+v.lang+')');o.value=v.voiceURI;select.append(o)}select.value=state[key]||'';
@@ -304,9 +317,9 @@ function fillVoiceSelect(id,lang,key){
 }
 function populateVoiceSettings(){fillVoiceSelect('voiceZh','zh-TW','voiceZH');fillVoiceSelect('voiceEn','en-US','voiceEN');$('speechRate').value=String(state.speechRate);$('speechRateLabel').textContent=Number(state.speechRate).toFixed(2)+'×';$('wrongPracticeBtn').disabled=!Object.keys(state.errors).length}
 function wireStudy(){
- $('voiceZh').onchange=()=>{state.voiceZH=$('voiceZh').value;save()};$('voiceEn').onchange=()=>{state.voiceEN=$('voiceEn').value;save()};
+ $('voiceZh').onchange=()=>{speechDefaultMode=false;state.voiceZH=$('voiceZh').value;save()};$('voiceEn').onchange=()=>{speechDefaultMode=false;state.voiceEN=$('voiceEn').value;save()};
  $('speechRate').oninput=()=>{state.speechRate=Number($('speechRate').value);$('speechRateLabel').textContent=state.speechRate.toFixed(2)+'×';save()};
- $('voiceTest').onclick=()=>talk([['你好，歡迎來到世界認字大冒險！','zh-TW'],['Hello! Let’s explore the world!','en-US']]);
+ $('voiceTest').onclick=()=>{if(state.muted){state.muted=false;save();soundIcon()}speechDefaultMode=false;voiceNotice('正在試聽中英文語音…');talk([['你好，歡迎來到世界認字大冒險！','zh-TW'],['Hello! Let’s explore the world!','en-US']],null,{test:true})};
  $('wrongPracticeBtn').onclick=openWrongPractice;$('closeWrongPractice').onclick=closeWrongPractice;$('wrongNext').onclick=()=>{wrongCursor++;drawWrongPractice()};
  if('speechSynthesis'in window&&typeof speechSynthesis.addEventListener==='function')speechSynthesis.addEventListener('voiceschanged',()=>{if(!$('parent').hidden)populateVoiceSettings()});
 }
@@ -432,12 +445,90 @@ const $=id=>document.getElementById(id), KEY='worldWordAdventureV5', OLD_KEY='wo
 const defaults=()=>({contentVersion:7,place:0,index:0,finished:false,first:0,attempts:0,errors:{},muted:false,geoStars:{},stampDates:{},wrongPracticed:{},voiceZH:'',voiceEN:'',speechRate:.82});
 let state=defaults();try{const valid=(s,max)=>s&&Number.isInteger(s.place)&&s.place>=0&&s.place<max&&Number.isInteger(s.index)&&s.index>=0&&s.index<=25;const s=JSON.parse(localStorage.getItem(KEY)||'null');if(valid(s,DATA.length)){state={...state,...s};if((s.contentVersion||0)<7&&s.finished){state.place=126;state.index=0;state.finished=false}state.contentVersion=7}else{const old=JSON.parse(localStorage.getItem(OLD_KEY)||'null');if(valid(old,42)){state={...state,...old};if(old.finished){state.place=42;state.index=0;state.finished=false}localStorage.setItem(KEY,JSON.stringify(state))}}}catch{}
 state.stampDates=cleanStampDates(state.stampDates);state.geoStars=state.geoStars&&typeof state.geoStars==='object'?state.geoStars:{};state.wrongPracticed=state.wrongPracticed&&typeof state.wrongPracticed==='object'?state.wrongPracticed:{};state.speechRate=Math.max(.65,Math.min(1.1,Number(state.speechRate)||.82));
-let place=state.place,index=state.index,reviewing=false,answered=false,missed=false,hold=null,current=null,anim=null,flightEnd=null,activeScreen='intro',speechToken=0,autoTimer=null,audioContext;
+let place=state.place,index=state.index,reviewing=false,answered=false,missed=false,hold=null,current=null,anim=null,flightEnd=null,activeScreen='intro',speechToken=0,autoTimer=null,audioContext,speechWatch=null,speechJobs=[],speechDefaultMode=false;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
 function sync(){if(!reviewing){state.place=place;state.index=index;save()}}
 function soundIcon(){$('sound').textContent=state.muted?'🔇':'🔊'}
-function stopSpeech(){speechToken++;clearTimeout(autoTimer);if('speechSynthesis'in window)window.speechSynthesis.cancel()}
-function talk(parts,onError){stopSpeech();if(state.muted||!('speechSynthesis'in window)){if(onError)onError();return}const token=speechToken;try{for(const [s,lang] of parts){const u=new SpeechSynthesisUtterance(s);u.lang=lang;u.rate=state.speechRate;const voice=configuredVoice(lang);if(voice)u.voice=voice;u.onerror=e=>{if(token===speechToken&&e.error!=='interrupted'&&e.error!=='canceled'&&onError)onError()};speechSynthesis.speak(u)}}catch{if(onError)onError()}}
+function voiceNotice(message){
+ $('voiceNoticeText').textContent=message;$('voiceNotice').hidden=false;
+}
+function voiceErrorMessage(code){
+ if(code==='muted')return '目前語音已關閉，按「中文試聽」即可開啟。';
+ if(code==='unsupported')return '此瀏覽器不支援系統語音，請改用 Safari 或 Chrome 開啟遊戲。';
+ return '系統未能開始或完成朗讀。請試聽中文或改用系統預設音色；若仍無聲，請用 Safari 開啟、確認媒體音量及裝置的朗讀聲音。';
+}
+function stopSpeech(){
+ speechToken++;clearTimeout(autoTimer);clearTimeout(speechWatch);
+ const hadJobs=speechJobs.length>0;speechJobs=[];
+ // Do not cancel an idle synthesizer, particularly just before the first user tap on iOS.
+ try{if('speechSynthesis'in window&&(hadJobs||speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}catch{}
+}
+function talk(parts,onError,options={}){
+ stopSpeech();
+ const token=speechToken;
+ let failed=false;
+ function fail(code){
+  if(failed||token!==speechToken)return;
+  failed=true;stopSpeech();
+  if(onError)onError();
+  if(code!=='muted'||options.test)voiceNotice(voiceErrorMessage(code));
+ }
+ if(state.muted){fail('muted');return}
+ if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){fail('unsupported');return}
+ const synth=speechSynthesis;
+ const valid=parts.filter(([t])=>String(t||'').trim());
+ if(!valid.length)return;
+ let completed=0;
+ function watch(){clearTimeout(speechWatch);speechWatch=setTimeout(()=>fail('timeout'),5500)}
+ try{
+  // Prepare the voice list, resume only if actually paused, and enqueue directly during the tap.
+  // Retain all utterances until onend: iOS/WebKit and other browsers may complete asynchronously.
+  synth.getVoices();
+  if(synth.paused)synth.resume();
+  speechJobs=valid.map(([text,lang])=>{
+   const u=new SpeechSynthesisUtterance(String(text));
+   u.lang=lang;u.rate=state.speechRate;u.volume=1;u.pitch=1;
+   const voice=(options.systemDefault||speechDefaultMode)?null:configuredVoice(lang);
+   if(voice)u.voice=voice;
+   u.onstart=()=>{
+    if(token!==speechToken||failed)return;
+    clearTimeout(speechWatch);
+    if(options.test)voiceNotice('裝置已開始朗讀。若你仍聽不到，請確認媒體音量，再試聽音效。');
+   };
+   u.onend=()=>{
+    if(token!==speechToken||failed)return;
+    completed++;
+    if(completed>=valid.length){
+     clearTimeout(speechWatch);speechJobs=[];
+     if(options.test)voiceNotice('裝置回報朗讀完成。若仍聽不到，請試聽音效，或在 Safari 重新開啟。');
+    }else watch();
+   };
+   u.onerror=e=>{if(token===speechToken&&!failed)fail(e.error||'error')};
+   return u;
+  });
+  watch();
+  // Enqueue all bilingual parts within the same activation, not in a timer.
+  for(const u of speechJobs.slice()){if(token!==speechToken||failed)break;synth.speak(u)}
+ }catch{fail('error')}
+}
+function testSpeech(useDefault=false){
+ if(state.muted){state.muted=false;save();soundIcon()}
+ speechDefaultMode=useDefault;
+ voiceNotice('正在試聽中文語音…');
+ talk([['你好！歡迎來到世界認字大冒險。','zh-TW']],null,{test:true,systemDefault:useDefault});
+}
+function wireVoiceCompatibility(){
+ $('voiceCheck').onclick=()=>testSpeech(false);
+ $('voiceRetry').onclick=()=>testSpeech(false);
+ $('voiceDefault').onclick=()=>testSpeech(true);
+ $('voiceTone').onclick=()=>{
+  if(state.muted){state.muted=false;save();soundIcon()}
+  stopSpeech();voiceNotice('正在播放三個音效。若音效有聲音、朗讀沒有，請確認裝置的中文語音。');chime();
+ };
+ $('voiceDismiss').onclick=()=>{$('voiceNotice').hidden=true};
+ // Ask WebKit to populate voices as early as possible without speaking before a gesture.
+ try{if('speechSynthesis'in window)speechSynthesis.getVoices()}catch{}
+}
 function tone(freq,d=.16,delay=0){if(state.muted)return;try{audioContext=audioContext||new (window.AudioContext||window.webkitAudioContext)();audioContext.resume().catch(()=>{});const o=audioContext.createOscillator(),g=audioContext.createGain(),t=audioContext.currentTime+delay;o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.07,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(audioContext.destination);o.start(t);o.stop(t+d)}catch{}}
 function chime(){tone(523);tone(659,.18,.12);tone(784,.22,.25)}
 // Bilingual feedback: each phrase plays once per shuffled cycle; no adjacent repeats.
@@ -497,11 +588,11 @@ function showEnd(){stopSpeech();screen('end');update();$('place').textContent='�
 function shuffled(a){const r=[...a];for(let i=r.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r}
 function options(q,visualOnly=false){const all=DATA[place].questions;const group=place>=42?all.slice(Math.floor(index/5)*5,Math.floor(index/5)*5+5):all;const pool=group.filter(x=>x.word!==q.word&&(!visualOnly||x.icon&&x.icon!==q.icon));return shuffled([q,...shuffled(pool).slice(0,2)])}
 function fallback(){if(!current||current.type!=='audio'||answered||activeScreen!=='game')return;$('picture').textContent=current.word;$('picture').className='word';$('audioHint').hidden=false;$('audioHint').textContent='目前聲音已關閉或無法播放，改成看文字選出相同的字詞。'}
-function hear(){if(!current)return;const q=current;talk([[q.story?q.story+' '+q.prompt:q.prompt||q.word,'zh-TW']],()=>{if(current===q)fallback()})}
+function hear(){if(!current)return;const q=current;if(q.type==='audio'&&!answered&&!state.muted){$('picture').textContent='🔊';$('picture').className='';$('audioHint').hidden=true}talk([[q.story?q.story+' '+q.prompt:q.prompt||q.word,'zh-TW']],()=>{if(current===q)fallback()})}
 function renderQuestion(){if(index>=25){showAward(true);return}stopSpeech();screen('game');update();answered=false;missed=false;current=DATA[place].questions[index];const q=current,stage=Math.floor(index/5),n=index%5;$('stage').textContent='第 '+(stage+1)+' / 5 關・第 '+(n+1)+' / 5 題';$('stars').textContent='⭐'.repeat(n)+'☆'.repeat(5-n);$('status').textContent='';$('zhuyin').hidden=true;$('next').hidden=true;$('audioHint').hidden=true;$('picture').className='';$('hear').hidden=!['audio','context','reading'].includes(q.type);$('choices').className='';$('choices').replaceChildren();
 let opts;
 if(q.type==='image'){$('hint').textContent=stage===4?'綜合挑戰・看圖選字':'看圖片，找出正確的字';$('picture').textContent=q.icon;opts=options(q).map(r=>({label:r.word,correct:r===q,kind:''}))}
-else if(q.type==='audio'){$('hint').textContent=stage===4?'綜合挑戰・聽音選字':'聽聲音，找出正確的字';$('picture').textContent='🔊';opts=options(q).map(r=>({label:r.word,correct:r===q,kind:''}));if(state.muted||!('speechSynthesis'in window))fallback();else autoTimer=setTimeout(hear,200)}
+else if(q.type==='audio'){$('hint').textContent=stage===4?'綜合挑戰・聽音選字':'聽聲音，找出正確的字';$('picture').textContent='🔊';opts=options(q).map(r=>({label:r.word,correct:r===q,kind:''}));if(state.muted||!('speechSynthesis'in window))fallback();else hear()}
 else if(q.type==='reverse'){$('hint').textContent=stage===4?'綜合挑戰・看字選圖':'看文字，選出正確的圖片';$('picture').textContent=q.word;$('picture').className=place>=42?'phrase':'word';opts=options(q,true).map(r=>({label:r.icon,correct:r===q,kind:'pic'}))}
 else if(q.type==='context'||q.type==='reading'){$('hint').textContent=q.prompt;$('picture').textContent=q.story||'💭';$('picture').className=q.story?'reading':'';$('choices').className='sentences';opts=q.distractors?shuffled([{label:q.word,correct:true,kind:''},...shuffled(q.distractors).slice(0,2).map(label=>({label,correct:false,kind:''}))]):options(q).map(r=>({label:r.word,correct:r===q,kind:''}))}
 else{$('hint').textContent='哪一組圖片和文字配對正確？';$('picture').textContent='🧩';$('choices').className='pairs';$('picture').style.minHeight='0';const group=place>=42?DATA[place].questions.slice(stage*5,stage*5+5):DATA[place].questions;const [a,b]=shuffled(group.filter(r=>r.icon&&r.word!==q.word&&r.icon!==q.icon)).slice(0,2);opts=shuffled([{label:q.word,icon:q.icon,correct:true,kind:'pair'},{label:b.word,icon:a.icon,correct:false,kind:'pair'},{label:a.word,icon:b.icon,correct:false,kind:'pair'}])}
@@ -681,6 +772,6 @@ function startFlight(){
 }
 
 $('skip').onclick=()=>{if(flightEnd)flightEnd()};
-$('atlasOpen').onclick=openAtlas;$('atlasClose').onclick=closeAtlas;wireStudy();save();soundIcon();if(state.finished)showEnd();else showIntro();
+$('atlasOpen').onclick=openAtlas;$('atlasClose').onclick=closeAtlas;wireStudy();save();wireVoiceCompatibility();soundIcon();if(state.finished)showEnd();else showIntro();
 if('serviceWorker'in navigator && /^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script></body></html>
